@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="ch-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E90FF"/>
+      <stop offset="100%" stop-color="#0A3D91"/>
+    </linearGradient>
+    <linearGradient id="ch-cape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2020"/>
+      <stop offset="100%" stop-color="#8B0000"/>
+    </linearGradient>
+    <linearGradient id="ch-belt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#FFA500"/>
+    </linearGradient>
+    <linearGradient id="ch-boot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3030"/>
+      <stop offset="100%" stop-color="#8B0000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cape - behind body -->
+  <path d="M360,310 Q300,310 240,450 Q180,600 160,800 Q200,820 300,780 L400,600 Z" fill="url(#ch-cape)" opacity="0.95"/>
+  <path d="M664,310 Q724,310 784,450 Q844,600 864,800 Q824,820 724,780 L624,600 Z" fill="url(#ch-cape)" opacity="0.95"/>
+  <!-- Cape inner folds -->
+  <path d="M360,310 Q340,400 280,550 Q240,650 220,780" fill="none" stroke="#CC1010" stroke-width="2" opacity="0.5"/>
+  <path d="M664,310 Q684,400 744,550 Q784,650 804,780" fill="none" stroke="#CC1010" stroke-width="2" opacity="0.5"/>
+
+  <!-- Neck -->
+  <rect x="472" y="270" width="80" height="60" rx="10" fill="#FFDAB9"/>
+
+  <!-- Body / Torso -->
+  <path d="M390,310 Q380,310 360,340 L340,500 Q340,540 380,560 L400,560 L400,620 L340,620 L340,560 Q320,560 310,580 L290,700 Q285,720 310,730 L400,730 L400,560 L624,560 L624,730 L714,730 Q739,720 734,700 L714,580 Q704,560 684,560 L624,560 L624,620 L684,620 L624,560 L644,560 Q668,540 684,500 L664,340 Q644,310 634,310 Z" fill="url(#ch-suit)"/>
+  <!-- Torso center -->
+  <path d="M390,310 L440,310 Q512,330 584,310 L634,310 L664,400 Q640,520 624,560 L400,560 Q384,520 360,400 Z" fill="url(#ch-suit)"/>
+
+  <!-- Chest emblem - star/shield -->
+  <polygon points="512,370 525,400 558,405 534,428 540,460 512,444 484,460 490,428 466,405 499,400" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+
+  <!-- Belt -->
+  <rect x="390" y="550" width="244" height="30" rx="8" fill="url(#ch-belt)"/>
+  <rect x="495" y="545" width="34" height="40" rx="6" fill="#FFD700" stroke="#CC8800" stroke-width="2"/>
+
+  <!-- Arms -->
+  <!-- Left arm -->
+  <path d="M360,340 Q320,350 280,420 L240,520 Q230,540 250,550 L280,540 L320,450 Q340,400 360,380" fill="url(#ch-suit)" stroke="#0A3D91" stroke-width="1"/>
+  <!-- Left hand -->
+  <ellipse cx="248" cy="545" rx="28" ry="22" fill="#FFDAB9"/>
+  <!-- Left fist detail -->
+  <path d="M230,540 Q248,530 266,540" fill="none" stroke="#E8C4A0" stroke-width="2"/>
+
+  <!-- Right arm -->
+  <path d="M664,340 Q704,350 744,420 L784,520 Q794,540 774,550 L744,540 L704,450 Q684,400 664,380" fill="url(#ch-suit)" stroke="#0A3D91" stroke-width="1"/>
+  <!-- Right hand -->
+  <ellipse cx="776" cy="545" rx="28" ry="22" fill="#FFDAB9"/>
+  <path d="M758,540 Q776,530 794,540" fill="none" stroke="#E8C4A0" stroke-width="2"/>
+
+  <!-- Legs -->
+  <!-- Left leg -->
+  <path d="M400,580 L390,730 L370,880 Q365,900 390,905 L440,905 Q455,900 450,880 L440,730 L450,580 Z" fill="url(#ch-suit)"/>
+  <!-- Right leg -->
+  <path d="M574,580 L564,730 L574,880 Q579,900 604,905 L654,905 Q669,900 664,880 L654,730 L634,580 Z" fill="url(#ch-suit)"/>
+
+  <!-- Boots -->
+  <path d="M370,840 L365,900 Q360,940 380,950 L450,955 Q470,950 465,930 L460,840 Z" fill="url(#ch-boot)"/>
+  <path d="M564,840 L559,900 Q554,940 574,950 L644,955 Q664,950 659,930 L654,840 Z" fill="url(#ch-boot)"/>
+  <!-- Boot tops -->
+  <path d="M370,840 Q415,825 460,840" fill="none" stroke="#FFD700" stroke-width="4"/>
+  <path d="M564,840 Q609,825 654,840" fill="none" stroke="#FFD700" stroke-width="4"/>
+
+  <!-- Collar/cape clasp -->
+  <path d="M430,305 Q512,290 594,305" fill="none" stroke="#FFD700" stroke-width="5"/>
+  <circle cx="512" cy="300" r="10" fill="#FFD700" stroke="#CC8800" stroke-width="2"/>
+
+  <!-- Face area - transparent/empty circle for photo composite -->
+  <!-- This area is intentionally empty so a face photo shows through behind the SVG -->
+  <circle cx="512" cy="180" r="105" fill="none" stroke="none"/>
+</svg>

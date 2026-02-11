@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="oceanDepth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0088cc"/>
+      <stop offset="25%" stop-color="#006699"/>
+      <stop offset="50%" stop-color="#004466"/>
+      <stop offset="75%" stop-color="#003344"/>
+      <stop offset="100%" stop-color="#001a2a"/>
+    </linearGradient>
+    <radialGradient id="lightBeam" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#44ddff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#44ddff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaweed1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#1a6633"/>
+      <stop offset="100%" stop-color="#33aa55"/>
+    </linearGradient>
+    <linearGradient id="seaweed2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#145528"/>
+      <stop offset="100%" stop-color="#2d8844"/>
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4a55a"/>
+      <stop offset="100%" stop-color="#9a8040"/>
+    </linearGradient>
+    <radialGradient id="bubble" cx="35%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#88ddff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#44aadd" stop-opacity="0.05"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ocean water -->
+  <rect width="1024" height="1024" fill="url(#oceanDepth)"/>
+
+  <!-- Light rays from surface -->
+  <polygon points="300,0 200,600 400,600" fill="#44ddff" opacity="0.04"/>
+  <polygon points="500,0 380,700 620,700" fill="#44ddff" opacity="0.05"/>
+  <polygon points="700,0 620,500 780,500" fill="#44ddff" opacity="0.04"/>
+  <polygon points="150,0 80,400 220,400" fill="#44ccee" opacity="0.03"/>
+  <polygon points="850,0 790,450 910,450" fill="#44ccee" opacity="0.03"/>
+
+  <!-- Light beam overlay -->
+  <rect width="1024" height="1024" fill="url(#lightBeam)"/>
+
+  <!-- Water surface caustics (wavy lines at top) -->
+  <g stroke="#66ddff" stroke-width="2" fill="none" opacity="0.15">
+    <path d="M 0,20 Q 60,10 120,25 Q 180,40 240,20 Q 300,0 360,25 Q 420,50 480,25 Q 540,0 600,20 Q 660,40 720,20 Q 780,0 840,25 Q 900,50 960,20 Q 990,10 1024,25"/>
+    <path d="M 0,50 Q 80,35 160,55 Q 240,75 320,50 Q 400,25 480,55 Q 560,85 640,55 Q 720,25 800,50 Q 880,75 960,50 Q 1000,35 1024,50"/>
+    <path d="M 0,80 Q 70,65 140,85 Q 210,105 280,80 Q 350,55 420,85 Q 490,115 560,80 Q 630,45 700,80 Q 770,115 840,80 Q 910,45 980,80 Q 1010,95 1024,80"/>
+  </g>
+
+  <!-- Sandy ocean floor -->
+  <path d="M 0,900 Q 100,880 200,895 Q 300,910 400,890 Q 500,870 600,895 Q 700,920 800,900 Q 900,880 1024,905 L 1024,1024 L 0,1024 Z" fill="url(#sandGrad)"/>
+  <path d="M 0,920 Q 150,905 300,920 Q 450,935 600,915 Q 750,895 900,920 Q 970,930 1024,920 L 1024,1024 L 0,1024 Z" fill="#b89848" opacity="0.5"/>
+
+  <!-- Small sand mounds -->
+  <ellipse cx="150" cy="950" rx="60" ry="15" fill="#c4a55a" opacity="0.4"/>
+  <ellipse cx="500" cy="940" rx="80" ry="18" fill="#c4a55a" opacity="0.3"/>
+  <ellipse cx="800" cy="955" rx="70" ry="14" fill="#c4a55a" opacity="0.4"/>
+
+  <!-- Seaweed clusters -->
+  <!-- Left seaweed -->
+  <g opacity="0.8">
+    <path d="M 80,1024 Q 70,960 85,920 Q 100,880 80,840 Q 60,800 75,760" stroke="url(#seaweed1)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 100,1024 Q 110,970 95,930 Q 80,890 100,850 Q 120,810 105,770 Q 90,730 110,700" stroke="url(#seaweed2)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M 120,1024 Q 115,980 130,950 Q 145,920 125,880 Q 105,840 125,810" stroke="url(#seaweed1)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right seaweed -->
+  <g opacity="0.8">
+    <path d="M 880,1024 Q 890,960 875,920 Q 860,880 880,840 Q 900,800 885,760 Q 870,720 890,690" stroke="url(#seaweed2)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 910,1024 Q 900,970 915,930 Q 930,890 910,850 Q 890,810 910,780" stroke="url(#seaweed1)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M 940,1024 Q 945,975 930,940 Q 915,905 935,870" stroke="url(#seaweed2)" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Middle seaweed -->
+  <g opacity="0.6">
+    <path d="M 480,1024 Q 470,980 485,950 Q 500,920 480,885 Q 460,850 480,820" stroke="url(#seaweed1)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 510,1024 Q 520,985 505,955 Q 490,925 510,895" stroke="url(#seaweed2)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Coral formations -->
+  <!-- Left coral -->
+  <g transform="translate(200, 920)">
+    <path d="M 0,0 Q -10,-30 -25,-50 Q -35,-65 -20,-70" stroke="#cc4466" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M 0,0 Q 5,-35 -5,-60 Q -10,-75 5,-80" stroke="#dd5577" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 0,0 Q 15,-25 25,-45 Q 30,-55 20,-60" stroke="#ee6688" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <circle cx="-20" cy="-70" r="6" fill="#ff7799"/>
+    <circle cx="5" cy="-80" r="5" fill="#ff88aa"/>
+    <circle cx="20" cy="-60" r="6" fill="#ff99aa"/>
+  </g>
+
+  <!-- Right coral -->
+  <g transform="translate(750, 930)">
+    <path d="M 0,0 Q -15,-25 -10,-50 Q -5,-65 -20,-75" stroke="#ff8844" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M 0,0 Q 10,-30 5,-55 Q 0,-70 15,-78" stroke="#ffaa55" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M 0,0 Q 20,-20 30,-40" stroke="#ff9944" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="-20" cy="-75" r="5" fill="#ffaa66"/>
+    <circle cx="15" cy="-78" r="4" fill="#ffbb77"/>
+    <circle cx="30" cy="-40" r="5" fill="#ffaa55"/>
+  </g>
+
+  <!-- Fish -->
+  <!-- Blue fish - left -->
+  <g transform="translate(180, 400)">
+    <ellipse cx="0" cy="0" rx="30" ry="15" fill="#4488ff"/>
+    <polygon points="-30,0 -50,-15 -50,15" fill="#3377ee"/>
+    <circle cx="18" cy="-4" r="4" fill="#ffffff"/>
+    <circle cx="19" cy="-4" r="2" fill="#111133"/>
+    <ellipse cx="0" cy="0" rx="30" ry="15" fill="#5599ff" opacity="0.3"/>
+    <!-- Fin -->
+    <path d="M -5,-15 Q 0,-28 10,-15" fill="#3377ee" opacity="0.7"/>
+  </g>
+
+  <!-- Orange fish - right -->
+  <g transform="translate(780, 300) scale(-1,1)">
+    <ellipse cx="0" cy="0" rx="25" ry="13" fill="#ff8833"/>
+    <polygon points="-25,0 -42,-12 -42,12" fill="#ee7722"/>
+    <circle cx="14" cy="-3" r="3.5" fill="#ffffff"/>
+    <circle cx="15" cy="-3" r="1.8" fill="#111133"/>
+    <!-- Stripes -->
+    <line x1="-5" y1="-12" x2="-5" y2="12" stroke="#ffaa55" stroke-width="3" opacity="0.4"/>
+    <line x1="5" y1="-11" x2="5" y2="11" stroke="#ffaa55" stroke-width="3" opacity="0.4"/>
+    <!-- Fin -->
+    <path d="M -3,-13 Q 2,-24 8,-13" fill="#ee7722" opacity="0.7"/>
+  </g>
+
+  <!-- Small yellow fish school -->
+  <g fill="#ffdd44">
+    <g transform="translate(400, 250)">
+      <ellipse cx="0" cy="0" rx="12" ry="7" fill="#ffdd44"/>
+      <polygon points="-12,0 -20,-6 -20,6" fill="#eecc33"/>
+      <circle cx="6" cy="-2" r="2" fill="#111133"/>
+    </g>
+    <g transform="translate(430, 235)">
+      <ellipse cx="0" cy="0" rx="10" ry="6" fill="#ffcc33"/>
+      <polygon points="-10,0 -17,-5 -17,5" fill="#ddbb22"/>
+      <circle cx="5" cy="-2" r="1.5" fill="#111133"/>
+    </g>
+    <g transform="translate(420, 265)">
+      <ellipse cx="0" cy="0" rx="11" ry="6" fill="#ffdd44"/>
+      <polygon points="-11,0 -18,-5 -18,5" fill="#eecc33"/>
+      <circle cx="5" cy="-2" r="1.5" fill="#111133"/>
+    </g>
+    <g transform="translate(450, 248)">
+      <ellipse cx="0" cy="0" rx="9" ry="5" fill="#ffcc33"/>
+      <polygon points="-9,0 -15,-4 -15,4" fill="#ddbb22"/>
+      <circle cx="4" cy="-1.5" r="1.5" fill="#111133"/>
+    </g>
+  </g>
+
+  <!-- Green puffer fish -->
+  <g transform="translate(600, 650)">
+    <circle cx="0" cy="0" r="22" fill="#55bb77"/>
+    <circle cx="0" cy="0" r="18" fill="#66cc88" opacity="0.5"/>
+    <circle cx="10" cy="-6" r="4" fill="#ffffff"/>
+    <circle cx="11" cy="-6" r="2" fill="#111133"/>
+    <polygon points="-22,0 -35,-8 -35,8" fill="#44aa66"/>
+    <!-- Spots -->
+    <circle cx="-5" cy="-10" r="2" fill="#44aa66" opacity="0.5"/>
+    <circle cx="0" cy="8" r="2" fill="#44aa66" opacity="0.5"/>
+    <circle cx="-12" cy="2" r="2" fill="#44aa66" opacity="0.5"/>
+  </g>
+
+  <!-- Bubbles -->
+  <g>
+    <!-- Large bubbles -->
+    <circle cx="300" cy="350" r="18" fill="none" stroke="#88ddff" stroke-width="1.5" opacity="0.3"/>
+    <circle cx="300" cy="350" r="18" fill="url(#bubble)"/>
+    <ellipse cx="294" cy="342" rx="5" ry="3" fill="#ffffff" opacity="0.3"/>
+
+    <circle cx="650" cy="200" r="22" fill="none" stroke="#88ddff" stroke-width="1.5" opacity="0.3"/>
+    <circle cx="650" cy="200" r="22" fill="url(#bubble)"/>
+    <ellipse cx="643" cy="190" rx="6" ry="4" fill="#ffffff" opacity="0.3"/>
+
+    <circle cx="500" cy="500" r="15" fill="none" stroke="#88ddff" stroke-width="1.5" opacity="0.3"/>
+    <circle cx="500" cy="500" r="15" fill="url(#bubble)"/>
+    <ellipse cx="495" cy="493" rx="4" ry="2.5" fill="#ffffff" opacity="0.3"/>
+
+    <!-- Medium bubbles -->
+    <circle cx="200" cy="550" r="10" fill="none" stroke="#88ddff" stroke-width="1" opacity="0.25"/>
+    <circle cx="200" cy="550" r="10" fill="url(#bubble)"/>
+
+    <circle cx="750" cy="480" r="12" fill="none" stroke="#88ddff" stroke-width="1" opacity="0.25"/>
+    <circle cx="750" cy="480" r="12" fill="url(#bubble)"/>
+
+    <circle cx="350" cy="150" r="11" fill="none" stroke="#88ddff" stroke-width="1" opacity="0.25"/>
+    <circle cx="350" cy="150" r="11" fill="url(#bubble)"/>
+
+    <circle cx="850" cy="550" r="9" fill="none" stroke="#88ddff" stroke-width="1" opacity="0.25"/>
+    <circle cx="850" cy="550" r="9" fill="url(#bubble)"/>
+
+    <!-- Small bubbles -->
+    <circle cx="150" cy="300" r="5" fill="#88ddff" opacity="0.15"/>
+    <circle cx="450" cy="400" r="4" fill="#88ddff" opacity="0.12"/>
+    <circle cx="700" cy="350" r="5" fill="#88ddff" opacity="0.15"/>
+    <circle cx="550" cy="600" r="3" fill="#88ddff" opacity="0.1"/>
+    <circle cx="250" cy="700" r="4" fill="#88ddff" opacity="0.12"/>
+    <circle cx="600" cy="100" r="5" fill="#88ddff" opacity="0.15"/>
+    <circle cx="900" cy="250" r="3" fill="#88ddff" opacity="0.1"/>
+    <circle cx="100" cy="450" r="4" fill="#88ddff" opacity="0.12"/>
+    <circle cx="320" cy="600" r="3" fill="#88ddff" opacity="0.1"/>
+    <circle cx="680" cy="550" r="4" fill="#88ddff" opacity="0.12"/>
+    <circle cx="820" cy="400" r="3" fill="#88ddff" opacity="0.1"/>
+    <circle cx="430" cy="700" r="5" fill="#88ddff" opacity="0.15"/>
+  </g>
+
+  <!-- Small shells on ocean floor -->
+  <g opacity="0.4">
+    <ellipse cx="350" cy="940" rx="10" ry="6" fill="#ffddaa" transform="rotate(-10 350 940)"/>
+    <ellipse cx="600" cy="925" rx="8" ry="5" fill="#ffccaa" transform="rotate(15 600 925)"/>
+    <ellipse cx="850" cy="950" rx="9" ry="5" fill="#ffeebb" transform="rotate(-5 850 950)"/>
+  </g>
+
+  <!-- Starfish -->
+  <g transform="translate(300, 960)" fill="#dd6644" opacity="0.6">
+    <polygon points="0,-15 4,-5 15,-5 6,2 9,13 0,7 -9,13 -6,2 -15,-5 -4,-5"/>
+  </g>
+
+  <!-- Deep water particles/plankton -->
+  <g fill="#88ccdd" opacity="0.1">
+    <circle cx="50" cy="200" r="1"/>
+    <circle cx="180" cy="480" r="1.5"/>
+    <circle cx="320" cy="750" r="1"/>
+    <circle cx="450" cy="300" r="1.5"/>
+    <circle cx="580" cy="550" r="1"/>
+    <circle cx="700" cy="700" r="1.5"/>
+    <circle cx="830" cy="350" r="1"/>
+    <circle cx="950" cy="600" r="1.5"/>
+    <circle cx="100" cy="650" r="1"/>
+    <circle cx="400" cy="850" r="1.5"/>
+    <circle cx="650" cy="450" r="1"/>
+    <circle cx="900" cy="750" r="1.5"/>
+  </g>
+</svg>

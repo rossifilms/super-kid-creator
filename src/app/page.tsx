@@ -1,65 +1,87 @@
-import Image from "next/image";
+import Link from "next/link";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-surface-dark text-white flex flex-col">
+      {/* Hero Section */}
+      <main className="flex-1 flex flex-col items-center justify-center px-6 relative overflow-hidden">
+        {/* Background glow effects */}
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-accent/10 rounded-full blur-[100px] pointer-events-none" />
+
+        {/* Logo */}
+        <div className="flex items-center gap-3 mb-8 z-10">
+          <span className="text-4xl">⚡</span>
+          <span className="font-bold text-2xl tracking-tight text-white/90">
+            Super Kid Creator
+          </span>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+
+        {/* Hero images preview */}
+        <div className="flex items-end gap-3 mb-10 z-10">
+          <div className="w-20 h-28 sm:w-24 sm:h-32 rounded-xl overflow-hidden border-2 border-white/10 -rotate-6 shadow-2xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/superheroes/Josh_rossi_8_year_old_superhero_named_firegirl_movie_poster_ful_b2fc04d4-dde8-41a6-8509-b16b6edc1aa0.png"
+              alt="Fire Girl Hero"
+              className="w-full h-full object-cover"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+          <div className="w-28 h-36 sm:w-32 sm:h-44 rounded-xl overflow-hidden border-2 border-primary/40 shadow-2xl shadow-primary/20 z-10">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/superheroes/Josh_rossi_8_year_old_super_hero_with_Liquid_Metal_suite_manipu_8f0f8e99-90a8-4179-a60a-cc4c6002bd08.png"
+              alt="Liquid Metal Hero"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="w-20 h-28 sm:w-24 sm:h-32 rounded-xl overflow-hidden border-2 border-white/10 rotate-6 shadow-2xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/superheroes/Josh_rossi_a_green_superhero_gangster_kid_male_hes_surfing_on_a_768e02f6-7ba7-4aa3-a5b0-287b0f7413a4.png"
+              alt="Green Surfer Hero"
+              className="w-full h-full object-cover"
+            />
+          </div>
         </div>
+
+        {/* Headline */}
+        <h1 className="text-4xl sm:text-6xl font-extrabold text-center mb-4 z-10 leading-tight">
+          Turn Your Kid Into a{" "}
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-light to-accent">
+            Superhero
+          </span>
+        </h1>
+        <p className="text-lg sm:text-xl text-white/50 text-center max-w-md mb-12 z-10">
+          Upload your photos, customize your look, and choose your hero identity.
+        </p>
+
+        {/* Single CTA Button */}
+        <Link
+          href="/upload"
+          className="z-10 group relative inline-flex items-center justify-center gap-3 px-12 py-5 bg-gradient-to-r from-primary to-primary-light text-white rounded-2xl font-bold text-xl shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all hover:-translate-y-1 hover:scale-105"
+        >
+          Get Started
+          <svg
+            className="w-6 h-6 transition-transform group-hover:translate-x-1"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            strokeWidth={2.5}
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+            />
+          </svg>
+        </Link>
       </main>
+
+      {/* Footer */}
+      <footer className="px-6 py-6 text-center text-sm text-white/20">
+        <p>Super Kid Creator &bull; Made with love for little heroes everywhere</p>
+      </footer>
     </div>
   );
 }

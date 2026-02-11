@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sr-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A90D9"/>
+      <stop offset="100%" stop-color="#1B3A6B"/>
+    </linearGradient>
+    <linearGradient id="sr-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0E0E0"/>
+      <stop offset="50%" stop-color="#B0B0B0"/>
+      <stop offset="100%" stop-color="#808080"/>
+    </linearGradient>
+    <linearGradient id="sr-visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60C0FF"/>
+      <stop offset="100%" stop-color="#2060A0"/>
+    </linearGradient>
+    <linearGradient id="sr-jet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C0C0C0"/>
+      <stop offset="100%" stop-color="#606060"/>
+    </linearGradient>
+    <linearGradient id="sr-flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF6600"/>
+      <stop offset="50%" stop-color="#FFCC00"/>
+      <stop offset="100%" stop-color="#FF330080"/>
+    </linearGradient>
+    <radialGradient id="sr-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#80D0FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#80D0FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Jetpack - behind body -->
+  <rect x="430" y="360" width="164" height="220" rx="20" fill="url(#sr-jet)" stroke="#404040" stroke-width="3"/>
+  <!-- Jetpack tanks -->
+  <rect x="440" y="380" width="50" height="180" rx="25" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <rect x="534" y="380" width="50" height="180" rx="25" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <!-- Jetpack vents -->
+  <rect x="448" y="555" width="34" height="15" rx="4" fill="#333"/>
+  <rect x="542" y="555" width="34" height="15" rx="4" fill="#333"/>
+  <!-- Jet flames -->
+  <path d="M455,570 Q465,620 455,680 Q465,650 475,680 Q485,620 475,570" fill="url(#sr-flame)" opacity="0.8"/>
+  <path d="M549,570 Q559,620 549,680 Q559,650 569,680 Q579,620 569,570" fill="url(#sr-flame)" opacity="0.8"/>
+  <!-- Flame glow -->
+  <ellipse cx="465" cy="640" rx="30" ry="50" fill="url(#sr-glow)" opacity="0.5"/>
+  <ellipse cx="559" cy="640" rx="30" ry="50" fill="url(#sr-glow)" opacity="0.5"/>
+
+  <!-- Helmet outline - surrounds the transparent face area -->
+  <path d="M407,100 Q407,40 512,40 Q617,40 617,100 L617,230 Q617,280 590,290 L560,300 L464,300 L434,290 Q407,280 407,230 Z" fill="url(#sr-silver)" stroke="#555" stroke-width="3"/>
+  <!-- Helmet inner dark area around face -->
+  <ellipse cx="512" cy="175" rx="90" ry="95" fill="#1B3A6B"/>
+  <!-- Face area - transparent cutout -->
+  <ellipse cx="512" cy="180" rx="80" ry="85" fill="none"/>
+  <!-- Helmet visor rim -->
+  <ellipse cx="512" cy="180" rx="82" ry="87" fill="none" stroke="#60C0FF" stroke-width="3" opacity="0.7"/>
+  <!-- Helmet top ridge -->
+  <path d="M480,45 Q512,30 544,45" fill="none" stroke="#60C0FF" stroke-width="4"/>
+  <!-- Helmet antenna -->
+  <line x1="512" y1="40" x2="512" y2="15" stroke="#B0B0B0" stroke-width="3"/>
+  <circle cx="512" cy="12" r="6" fill="#60C0FF"/>
+
+  <!-- Neck seal -->
+  <rect x="468" y="290" width="88" height="30" rx="10" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+
+  <!-- Body / Space suit torso -->
+  <path d="M400,320 Q380,320 370,350 L355,520 Q355,570 400,580 L430,580 L430,600 L594,600 L594,580 L624,580 Q669,570 669,520 L654,350 Q644,320 624,320 Z" fill="url(#sr-suit)" stroke="#1B3A6B" stroke-width="2"/>
+
+  <!-- Chest panel -->
+  <rect x="445" y="350" width="134" height="100" rx="15" fill="url(#sr-silver)" stroke="#555" stroke-width="2" opacity="0.7"/>
+  <!-- Chest lights -->
+  <circle cx="480" cy="385" r="8" fill="#60C0FF"/>
+  <circle cx="512" cy="385" r="8" fill="#60C0FF"/>
+  <circle cx="544" cy="385" r="8" fill="#60C0FF"/>
+  <!-- Chest display -->
+  <rect x="465" y="405" width="94" height="30" rx="5" fill="#0A1A3B" stroke="#60C0FF" stroke-width="1"/>
+  <line x1="475" y1="415" x2="520" y2="415" stroke="#60C0FF" stroke-width="2" opacity="0.6"/>
+  <line x1="475" y1="425" x2="540" y2="425" stroke="#60C0FF" stroke-width="2" opacity="0.4"/>
+
+  <!-- Utility belt -->
+  <rect x="395" y="580" width="234" height="28" rx="8" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <rect x="440" y="578" width="24" height="32" rx="4" fill="#404040" stroke="#555" stroke-width="1"/>
+  <rect x="500" y="578" width="24" height="32" rx="4" fill="#404040" stroke="#555" stroke-width="1"/>
+  <rect x="560" y="578" width="24" height="32" rx="4" fill="#404040" stroke="#555" stroke-width="1"/>
+
+  <!-- Arms -->
+  <!-- Left arm -->
+  <path d="M370,350 Q320,360 280,430 L250,530 Q240,560 260,570 L290,560 L320,470 Q340,410 370,390" fill="url(#sr-suit)" stroke="#1B3A6B" stroke-width="2"/>
+  <!-- Left shoulder pad -->
+  <ellipse cx="370" cy="345" rx="35" ry="20" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <!-- Left glove -->
+  <path d="M250,530 Q235,560 240,580 Q245,600 270,600 Q290,595 295,575 L290,555" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <!-- Left wrist display -->
+  <rect x="268" y="510" width="35" height="20" rx="4" fill="#0A1A3B" stroke="#60C0FF" stroke-width="1"/>
+
+  <!-- Right arm -->
+  <path d="M654,350 Q704,360 744,430 L774,530 Q784,560 764,570 L734,560 L704,470 Q684,410 654,390" fill="url(#sr-suit)" stroke="#1B3A6B" stroke-width="2"/>
+  <!-- Right shoulder pad -->
+  <ellipse cx="654" cy="345" rx="35" ry="20" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <!-- Right glove -->
+  <path d="M774,530 Q789,560 784,580 Q779,600 754,600 Q734,595 729,575 L734,555" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+
+  <!-- Legs -->
+  <!-- Left leg -->
+  <path d="M410,608 L400,750 L390,880 Q385,910 410,915 L460,915 Q480,910 475,880 L465,750 L460,608 Z" fill="url(#sr-suit)" stroke="#1B3A6B" stroke-width="2"/>
+  <!-- Right leg -->
+  <path d="M564,608 L559,750 L554,880 Q549,910 569,915 L619,915 Q639,910 634,880 L629,750 L624,608 Z" fill="url(#sr-suit)" stroke="#1B3A6B" stroke-width="2"/>
+
+  <!-- Knee pads -->
+  <ellipse cx="435" cy="750" rx="30" ry="18" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <ellipse cx="589" cy="750" rx="30" ry="18" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+
+  <!-- Boots -->
+  <path d="M390,860 L385,910 Q378,950 395,960 L470,965 Q490,958 485,935 L480,860 Z" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <path d="M544,860 L539,910 Q532,950 549,960 L624,965 Q644,958 639,935 L634,860 Z" fill="url(#sr-silver)" stroke="#555" stroke-width="2"/>
+  <!-- Boot accents -->
+  <path d="M390,870 Q435,855 480,870" fill="none" stroke="#60C0FF" stroke-width="3"/>
+  <path d="M544,870 Q589,855 634,870" fill="none" stroke="#60C0FF" stroke-width="3"/>
+
+  <!-- Stars / space decorations -->
+  <circle cx="200" cy="100" r="3" fill="#FFF" opacity="0.6"/>
+  <circle cx="820" cy="150" r="2" fill="#FFF" opacity="0.5"/>
+  <circle cx="150" cy="500" r="2" fill="#FFF" opacity="0.4"/>
+  <circle cx="880" cy="400" r="3" fill="#FFF" opacity="0.5"/>
+  <circle cx="100" cy="800" r="2" fill="#FFF" opacity="0.3"/>
+  <circle cx="920" cy="700" r="2" fill="#FFF" opacity="0.4"/>
+</svg>

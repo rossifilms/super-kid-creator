@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="castleSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0a3e"/>
+      <stop offset="30%" stop-color="#2d1566"/>
+      <stop offset="60%" stop-color="#4a2080"/>
+      <stop offset="100%" stop-color="#6b3399"/>
+    </linearGradient>
+    <linearGradient id="castleWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8888aa"/>
+      <stop offset="100%" stop-color="#666688"/>
+    </linearGradient>
+    <linearGradient id="towerWall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7777aa"/>
+      <stop offset="50%" stop-color="#9999bb"/>
+      <stop offset="100%" stop-color="#7777aa"/>
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5533aa"/>
+      <stop offset="100%" stop-color="#3322aa"/>
+    </linearGradient>
+    <radialGradient id="sparkle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3322"/>
+      <stop offset="100%" stop-color="#0d1a11"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="1024" height="1024" fill="url(#castleSky)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff">
+    <circle cx="50" cy="40" r="1.5" opacity="0.8"/>
+    <circle cx="130" cy="80" r="1" opacity="0.6"/>
+    <circle cx="200" cy="30" r="2" opacity="0.9"/>
+    <circle cx="300" cy="60" r="1" opacity="0.5"/>
+    <circle cx="380" cy="90" r="1.5" opacity="0.7"/>
+    <circle cx="500" cy="40" r="1" opacity="0.8"/>
+    <circle cx="600" cy="70" r="2" opacity="0.6"/>
+    <circle cx="700" cy="35" r="1.5" opacity="0.9"/>
+    <circle cx="800" cy="85" r="1" opacity="0.5"/>
+    <circle cx="900" cy="50" r="2" opacity="0.8"/>
+    <circle cx="970" cy="30" r="1" opacity="0.7"/>
+    <circle cx="80" cy="160" r="1" opacity="0.4"/>
+    <circle cx="250" cy="140" r="1.5" opacity="0.6"/>
+    <circle cx="450" cy="120" r="1" opacity="0.5"/>
+    <circle cx="650" cy="150" r="1.5" opacity="0.7"/>
+    <circle cx="850" cy="130" r="1" opacity="0.4"/>
+    <circle cx="950" cy="160" r="2" opacity="0.6"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="150" cy="120" r="50" fill="#eeeeff" opacity="0.15"/>
+  <circle cx="150" cy="120" r="35" fill="#ffffee"/>
+  <circle cx="142" cy="112" r="5" fill="#ddddc8" opacity="0.4"/>
+  <circle cx="158" cy="128" r="3.5" fill="#ddddc8" opacity="0.3"/>
+
+  <!-- Distant hills -->
+  <ellipse cx="512" cy="850" rx="700" ry="200" fill="#1a2a1a"/>
+  <ellipse cx="200" cy="870" rx="400" ry="180" fill="#152215"/>
+  <ellipse cx="824" cy="860" rx="400" ry="170" fill="#152215"/>
+
+  <!-- === CASTLE === -->
+
+  <!-- Main castle body -->
+  <rect x="320" y="420" width="384" height="380" fill="url(#castleWall)"/>
+
+  <!-- Castle battlements on main body -->
+  <g fill="#8888aa">
+    <rect x="320" y="400" width="32" height="30"/>
+    <rect x="368" y="400" width="32" height="30"/>
+    <rect x="416" y="400" width="32" height="30"/>
+    <rect x="464" y="400" width="32" height="30"/>
+    <rect x="512" y="400" width="32" height="30"/>
+    <rect x="560" y="400" width="32" height="30"/>
+    <rect x="608" y="400" width="32" height="30"/>
+    <rect x="656" y="400" width="32" height="30"/>
+  </g>
+
+  <!-- Main gate -->
+  <rect x="450" y="640" width="124" height="160" fill="#3a2a1a" rx="62 62 0 0"/>
+  <path d="M 450,800 L 450,680 Q 450,640 512,640 Q 574,640 574,680 L 574,800 Z" fill="#3a2a1a"/>
+  <!-- Gate details -->
+  <rect x="460" y="660" width="104" height="140" fill="#2a1a0a" rx="52 52 0 0" opacity="0.5"/>
+  <path d="M 460,800 L 460,690 Q 460,660 512,660 Q 564,660 564,690 L 564,800 Z" fill="#2a1a0a" opacity="0.5"/>
+  <!-- Gate hardware -->
+  <circle cx="490" cy="740" r="5" fill="#cc9933"/>
+  <circle cx="534" cy="740" r="5" fill="#cc9933"/>
+  <rect x="508" y="720" width="8" height="40" fill="#aa7722" rx="2"/>
+
+  <!-- Windows on main body -->
+  <g>
+    <rect x="360" y="470" width="30" height="45" fill="#ffdd66" opacity="0.7" rx="15 15 0 0"/>
+    <path d="M 360,515 L 360,485 Q 360,470 375,470 Q 390,470 390,485 L 390,515 Z" fill="#ffdd66" opacity="0.7"/>
+    <rect x="440" y="470" width="30" height="45" fill="#ffcc44" opacity="0.5" rx="15 15 0 0"/>
+    <path d="M 440,515 L 440,485 Q 440,470 455,470 Q 470,470 470,485 L 470,515 Z" fill="#ffcc44" opacity="0.5"/>
+    <rect x="554" y="470" width="30" height="45" fill="#ffdd66" opacity="0.7" rx="15 15 0 0"/>
+    <path d="M 554,515 L 554,485 Q 554,470 569,470 Q 584,470 584,485 L 584,515 Z" fill="#ffdd66" opacity="0.7"/>
+    <rect x="634" y="470" width="30" height="45" fill="#ffcc44" opacity="0.5" rx="15 15 0 0"/>
+    <path d="M 634,515 L 634,485 Q 634,470 649,470 Q 664,470 664,485 L 664,515 Z" fill="#ffcc44" opacity="0.5"/>
+
+    <rect x="360" y="560" width="30" height="45" fill="#ffcc44" opacity="0.5" rx="15 15 0 0"/>
+    <path d="M 360,605 L 360,575 Q 360,560 375,560 Q 390,560 390,575 L 390,605 Z" fill="#ffcc44" opacity="0.5"/>
+    <rect x="634" y="560" width="30" height="45" fill="#ffdd66" opacity="0.6" rx="15 15 0 0"/>
+    <path d="M 634,605 L 634,575 Q 634,560 649,560 Q 664,560 664,575 L 664,605 Z" fill="#ffdd66" opacity="0.6"/>
+  </g>
+
+  <!-- Left tower -->
+  <rect x="220" y="280" width="110" height="520" fill="url(#towerWall)"/>
+  <!-- Left tower roof (cone) -->
+  <polygon points="275,150 210,280 340,280" fill="url(#roofGrad)"/>
+  <polygon points="275,150 210,280 340,280" fill="#6644cc" opacity="0.3"/>
+  <!-- Left tower flag -->
+  <line x1="275" y1="100" x2="275" y2="155" stroke="#5c3a1e" stroke-width="3"/>
+  <polygon points="275,105 310,115 275,125" fill="#cc3333" opacity="0.9"/>
+  <!-- Left tower battlements -->
+  <g fill="#8888bb">
+    <rect x="220" y="265" width="18" height="20"/>
+    <rect x="250" y="265" width="18" height="20"/>
+    <rect x="280" y="265" width="18" height="20"/>
+    <rect x="310" y="265" width="18" height="20"/>
+  </g>
+  <!-- Left tower windows -->
+  <rect x="260" y="320" width="24" height="36" fill="#ffdd66" opacity="0.6" rx="12 12 0 0"/>
+  <path d="M 260,356 L 260,336 Q 260,320 272,320 Q 284,320 284,336 L 284,356 Z" fill="#ffdd66" opacity="0.6"/>
+  <rect x="260" y="400" width="24" height="36" fill="#ffcc44" opacity="0.5" rx="12 12 0 0"/>
+  <path d="M 260,436 L 260,416 Q 260,400 272,400 Q 284,400 284,416 L 284,436 Z" fill="#ffcc44" opacity="0.5"/>
+  <rect x="260" y="480" width="24" height="36" fill="#ffdd66" opacity="0.6" rx="12 12 0 0"/>
+  <path d="M 260,516 L 260,496 Q 260,480 272,480 Q 284,480 284,496 L 284,516 Z" fill="#ffdd66" opacity="0.6"/>
+
+  <!-- Right tower -->
+  <rect x="694" y="280" width="110" height="520" fill="url(#towerWall)"/>
+  <!-- Right tower roof -->
+  <polygon points="749,150 684,280 814,280" fill="url(#roofGrad)"/>
+  <polygon points="749,150 684,280 814,280" fill="#6644cc" opacity="0.3"/>
+  <!-- Right tower flag -->
+  <line x1="749" y1="100" x2="749" y2="155" stroke="#5c3a1e" stroke-width="3"/>
+  <polygon points="749,105 714,115 749,125" fill="#3366cc" opacity="0.9"/>
+  <!-- Right tower battlements -->
+  <g fill="#8888bb">
+    <rect x="694" y="265" width="18" height="20"/>
+    <rect x="724" y="265" width="18" height="20"/>
+    <rect x="754" y="265" width="18" height="20"/>
+    <rect x="784" y="265" width="18" height="20"/>
+  </g>
+  <!-- Right tower windows -->
+  <rect x="734" y="320" width="24" height="36" fill="#ffcc44" opacity="0.5" rx="12 12 0 0"/>
+  <path d="M 734,356 L 734,336 Q 734,320 746,320 Q 758,320 758,336 L 758,356 Z" fill="#ffcc44" opacity="0.5"/>
+  <rect x="734" y="400" width="24" height="36" fill="#ffdd66" opacity="0.6" rx="12 12 0 0"/>
+  <path d="M 734,436 L 734,416 Q 734,400 746,400 Q 758,400 758,416 L 758,436 Z" fill="#ffdd66" opacity="0.6"/>
+  <rect x="734" y="480" width="24" height="36" fill="#ffcc44" opacity="0.5" rx="12 12 0 0"/>
+  <path d="M 734,516 L 734,496 Q 734,480 746,480 Q 758,480 758,496 L 758,516 Z" fill="#ffcc44" opacity="0.5"/>
+
+  <!-- Center tower (tallest) -->
+  <rect x="462" y="220" width="100" height="200" fill="url(#towerWall)"/>
+  <polygon points="512,100 450,220 574,220" fill="url(#roofGrad)"/>
+  <polygon points="512,100 450,220 574,220" fill="#7755dd" opacity="0.3"/>
+  <!-- Center tower flag -->
+  <line x1="512" y1="55" x2="512" y2="105" stroke="#5c3a1e" stroke-width="3"/>
+  <polygon points="512,60 545,72 512,84" fill="#ffcc00" opacity="0.9"/>
+  <!-- Center tower battlements -->
+  <g fill="#9999cc">
+    <rect x="462" y="208" width="16" height="16"/>
+    <rect x="488" y="208" width="16" height="16"/>
+    <rect x="516" y="208" width="16" height="16"/>
+    <rect x="542" y="208" width="16" height="16"/>
+  </g>
+  <!-- Center tower window -->
+  <rect x="496" y="260" width="28" height="42" fill="#ffdd66" opacity="0.8" rx="14 14 0 0"/>
+  <path d="M 496,302 L 496,278 Q 496,260 510,260 Q 524,260 524,278 L 524,302 Z" fill="#ffdd66" opacity="0.8"/>
+  <rect x="496" y="340" width="28" height="42" fill="#ffcc44" opacity="0.6" rx="14 14 0 0"/>
+  <path d="M 496,382 L 496,358 Q 496,340 510,340 Q 524,340 524,358 L 524,382 Z" fill="#ffcc44" opacity="0.6"/>
+
+  <!-- Stone texture lines on walls -->
+  <g stroke="#666688" stroke-width="1" opacity="0.15">
+    <line x1="320" y1="460" x2="704" y2="460"/>
+    <line x1="320" y1="520" x2="704" y2="520"/>
+    <line x1="320" y1="580" x2="704" y2="580"/>
+    <line x1="320" y1="640" x2="450" y2="640"/>
+    <line x1="574" y1="640" x2="704" y2="640"/>
+    <line x1="320" y1="700" x2="450" y2="700"/>
+    <line x1="574" y1="700" x2="704" y2="700"/>
+    <line x1="320" y1="760" x2="450" y2="760"/>
+    <line x1="574" y1="760" x2="704" y2="760"/>
+  </g>
+
+  <!-- Ground -->
+  <rect x="0" y="800" width="1024" height="224" fill="url(#groundGrad)"/>
+  <path d="M 0,800 Q 256,785 512,800 Q 768,815 1024,800 L 1024,820 Q 768,835 512,820 Q 256,805 0,820 Z" fill="#1a3322" opacity="0.5"/>
+
+  <!-- Path to castle -->
+  <path d="M 450,800 Q 460,850 440,900 Q 420,950 380,1024 L 644,1024 Q 604,950 584,900 Q 564,850 574,800" fill="#665544" opacity="0.4"/>
+  <path d="M 460,800 Q 468,850 452,900 Q 438,950 410,1024 L 614,1024 Q 586,950 572,900 Q 556,850 564,800" fill="#554433" opacity="0.3"/>
+
+  <!-- SPARKLES AND MAGIC -->
+  <g>
+    <!-- Large sparkles -->
+    <g fill="#ffffff" opacity="0.9">
+      <polygon points="180,200 183,192 190,192 184,187 186,180 180,184 174,180 176,187 170,192 177,192"/>
+      <polygon points="840,180 843,172 850,172 844,167 846,160 840,164 834,160 836,167 830,172 837,172"/>
+      <polygon points="380,300 383,292 390,292 384,287 386,280 380,284 374,280 376,287 370,292 377,292"/>
+      <polygon points="640,250 643,242 650,242 644,237 646,230 640,234 634,230 636,237 630,242 637,242"/>
+    </g>
+
+    <!-- Medium sparkles -->
+    <g fill="#ddbbff" opacity="0.7">
+      <polygon points="100,350 102,345 107,345 103,342 104,337 100,340 96,337 97,342 93,345 98,345"/>
+      <polygon points="920,320 922,315 927,315 923,312 924,307 920,310 916,307 917,312 913,315 918,315"/>
+      <polygon points="300,150 302,145 307,145 303,142 304,137 300,140 296,137 297,142 293,145 298,145"/>
+      <polygon points="720,100 722,95 727,95 723,92 724,87 720,90 716,87 717,92 713,95 718,95"/>
+    </g>
+
+    <!-- Tiny floating sparkle dots -->
+    <g fill="#eeddff" opacity="0.5">
+      <circle cx="160" cy="280" r="2"/>
+      <circle cx="860" cy="260" r="2"/>
+      <circle cx="420" cy="180" r="1.5"/>
+      <circle cx="600" cy="160" r="1.5"/>
+      <circle cx="280" cy="220" r="2"/>
+      <circle cx="750" cy="200" r="1.5"/>
+      <circle cx="512" cy="80" r="2"/>
+      <circle cx="350" cy="350" r="1.5"/>
+      <circle cx="670" cy="330" r="2"/>
+    </g>
+
+    <!-- Glowing particles near towers -->
+    <g fill="#ffddff" opacity="0.3">
+      <circle cx="275" cy="200" r="4"/>
+      <circle cx="250" cy="250" r="3"/>
+      <circle cx="300" cy="230" r="3.5"/>
+      <circle cx="749" cy="200" r="4"/>
+      <circle cx="725" cy="240" r="3"/>
+      <circle cx="775" cy="260" r="3.5"/>
+      <circle cx="512" cy="130" r="5"/>
+      <circle cx="490" cy="170" r="3"/>
+      <circle cx="540" cy="160" r="4"/>
+    </g>
+  </g>
+
+  <!-- Magical aura around castle -->
+  <ellipse cx="512" cy="500" rx="320" ry="400" fill="#8844cc" opacity="0.03"/>
+  <ellipse cx="512" cy="500" rx="250" ry="350" fill="#aa66ff" opacity="0.03"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256">
+  <defs>
+    <linearGradient id="nj-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A2A2A"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+    <linearGradient id="nj-wrap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#333333"/>
+      <stop offset="100%" stop-color="#1A1A1A"/>
+    </linearGradient>
+    <linearGradient id="nj-blade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8E8E8"/>
+      <stop offset="40%" stop-color="#D0D0D0"/>
+      <stop offset="100%" stop-color="#A0A0A0"/>
+    </linearGradient>
+    <linearGradient id="nj-sash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B0000"/>
+      <stop offset="100%" stop-color="#CC2020"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sword handles -->
+  <line x1="380" y1="200" x2="440" y2="650" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <line x1="644" y1="200" x2="584" y2="650" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <!-- Sword blades -->
+  <path d="M376,200 L370,50 Q372,30 380,30 Q388,30 390,50 L384,200" fill="url(#nj-blade)" stroke="#999" stroke-width="1"/>
+  <path d="M640,200 L634,50 Q636,30 644,30 Q652,30 654,50 L648,200" fill="url(#nj-blade)" stroke="#999" stroke-width="1"/>
+  <rect x="362" y="195" width="40" height="10" rx="3" fill="#8B6914"/>
+  <rect x="622" y="195" width="40" height="10" rx="3" fill="#8B6914"/>
+
+  <!-- Hood -->
+  <path d="M400,80 Q400,40 512,35 Q624,40 624,80 L624,240 Q624,280 600,290 L560,300 L464,300 L424,290 Q400,280 400,240 Z" fill="url(#nj-suit)"/>
+
+  <!-- Face area -->
+  <ellipse cx="512" cy="185" rx="82" ry="90" fill="none"/>
+
+  <!-- Face mask below eyes -->
+  <path d="M430,220 Q512,260 594,220 L594,290 Q512,310 430,290 Z" fill="url(#nj-wrap)" opacity="0.85"/>
+
+  <!-- Neck -->
+  <rect x="475" y="290" width="74" height="30" rx="5" fill="url(#nj-suit)"/>
+
+  <!-- Torso -->
+  <path d="M400,320 Q375,320 365,350 L350,520 Q350,570 395,580 L430,580 L594,580 L629,580 Q674,570 674,520 L659,350 Q649,320 624,320 Z" fill="url(#nj-suit)"/>
+
+  <!-- Chest wrapping -->
+  <path d="M410,340 L614,370" fill="none" stroke="#3A3A3A" stroke-width="6" opacity="0.6"/>
+  <path d="M410,370 L614,400" fill="none" stroke="#3A3A3A" stroke-width="6" opacity="0.6"/>
+  <path d="M410,400 L614,430" fill="none" stroke="#3A3A3A" stroke-width="6" opacity="0.6"/>
+
+  <!-- Sash -->
+  <path d="M390,560 Q512,540 634,560 L634,590 Q512,570 390,590 Z" fill="url(#nj-sash)"/>
+  <path d="M460,580 L440,680 Q435,700 445,700 L465,695 Q470,690 465,670 L470,580" fill="url(#nj-sash)"/>
+
+  <!-- Arms -->
+  <path d="M365,350 Q315,360 275,430 L245,530 Q235,555 255,565 L280,555 L310,470 Q335,405 365,385" fill="url(#nj-suit)"/>
+  <path d="M245,530 Q230,558 240,575 Q250,590 270,585 Q285,578 280,555" fill="url(#nj-wrap)"/>
+  <path d="M659,350 Q709,360 749,430 L779,530 Q789,555 769,565 L744,555 L714,470 Q689,405 659,385" fill="url(#nj-suit)"/>
+  <path d="M779,530 Q794,558 784,575 Q774,590 754,585 Q739,578 744,555" fill="url(#nj-wrap)"/>
+
+  <!-- Legs -->
+  <path d="M410,580 L400,730 L390,870 Q385,900 410,905 L460,905 Q480,900 475,870 L465,730 L460,580 Z" fill="url(#nj-suit)"/>
+  <path d="M564,580 L559,730 L554,870 Q549,900 569,905 L619,905 Q639,900 634,870 L629,730 L624,580 Z" fill="url(#nj-suit)"/>
+
+  <!-- Tabi boots -->
+  <path d="M390,870 L385,920 Q380,950 395,960 L425,960 Q432,955 430,945 L432,920 L435,870" fill="url(#nj-suit)"/>
+  <path d="M435,870 L438,920 Q440,950 455,960 L475,960 Q485,955 480,940 L478,870" fill="url(#nj-suit)"/>
+  <path d="M554,870 L549,920 Q544,950 559,960 L589,960 Q596,955 594,945 L596,920 L599,870" fill="url(#nj-suit)"/>
+  <path d="M599,870 L602,920 Q604,950 619,960 L639,960 Q649,955 644,940 L642,870" fill="url(#nj-suit)"/>
+</svg>

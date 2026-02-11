@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256">
+  <defs>
+    <linearGradient id="tt-armor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF8C00"/>
+      <stop offset="100%" stop-color="#CC5500"/>
+    </linearGradient>
+    <linearGradient id="tt-armor2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB040"/>
+      <stop offset="100%" stop-color="#E06000"/>
+    </linearGradient>
+    <linearGradient id="tt-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#444"/>
+      <stop offset="100%" stop-color="#222"/>
+    </linearGradient>
+    <linearGradient id="tt-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0E0E0"/>
+      <stop offset="50%" stop-color="#A0A0A0"/>
+      <stop offset="100%" stop-color="#707070"/>
+    </linearGradient>
+    <radialGradient id="tt-chest" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#60D0FF"/>
+      <stop offset="70%" stop-color="#0088CC"/>
+      <stop offset="100%" stop-color="#004466"/>
+    </radialGradient>
+    <radialGradient id="tt-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#60D0FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#60D0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tt-repulsor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#60D0FF"/>
+      <stop offset="100%" stop-color="#0066AA"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Helmet -->
+  <path d="M400,80 Q400,35 512,30 Q624,35 624,80 L630,220 Q630,280 600,295 L570,305 L454,305 L424,295 Q394,280 394,220 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M460,40 Q512,25 564,40" fill="none" stroke="#FFB040" stroke-width="5"/>
+  <path d="M440,90 Q512,75 584,90 L580,110 Q512,95 444,110 Z" fill="#FFB040" opacity="0.5"/>
+
+  <!-- Face area -->
+  <path d="M432,110 Q432,140 440,200 Q450,260 460,275 Q480,295 512,300 Q544,295 564,275 Q574,260 584,200 Q592,140 592,110 Q592,80 512,75 Q432,80 432,110 Z" fill="none"/>
+  <path d="M432,110 Q432,140 440,200 Q450,260 460,275 Q480,295 512,300 Q544,295 564,275 Q574,260 584,200 Q592,140 592,110 Q592,80 512,75 Q432,80 432,110 Z" fill="none" stroke="#60D0FF" stroke-width="2" opacity="0.6"/>
+
+  <!-- Neck -->
+  <rect x="465" y="300" width="94" height="35" rx="10" fill="url(#tt-dark)" stroke="#444" stroke-width="2"/>
+
+  <!-- Torso -->
+  <path d="M390,335 Q365,335 355,370 L340,540 Q340,585 390,600 L420,600 L604,600 L634,600 Q684,585 684,540 L669,370 Q659,335 634,335 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+
+  <!-- Armor plate lines -->
+  <path d="M390,335 L440,400 L440,600" fill="none" stroke="#CC5500" stroke-width="2" opacity="0.6"/>
+  <path d="M634,335 L584,400 L584,600" fill="none" stroke="#CC5500" stroke-width="2" opacity="0.6"/>
+
+  <!-- Chest reactor -->
+  <circle cx="512" cy="460" r="45" fill="url(#tt-dark)" stroke="#444" stroke-width="3"/>
+  <circle cx="512" cy="460" r="38" fill="url(#tt-chest)"/>
+  <circle cx="512" cy="460" r="65" fill="url(#tt-glow)"/>
+  <circle cx="512" cy="460" r="38" fill="none" stroke="#60D0FF" stroke-width="2"/>
+  <polygon points="512,435 530,475 494,475" fill="none" stroke="#80E0FF" stroke-width="2" opacity="0.7"/>
+
+  <!-- Belt -->
+  <rect x="385" y="590" width="254" height="30" rx="8" fill="url(#tt-dark)" stroke="#555" stroke-width="2"/>
+  <circle cx="430" cy="605" r="5" fill="#60D0FF" opacity="0.7"/>
+  <circle cx="512" cy="605" r="5" fill="#60D0FF" opacity="0.7"/>
+  <circle cx="594" cy="605" r="5" fill="#60D0FF" opacity="0.7"/>
+
+  <!-- Shoulders -->
+  <path d="M355,340 Q340,335 310,350 Q285,365 280,390 Q278,410 300,415 L370,395 Q380,380 375,360 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M669,340 Q684,335 714,350 Q739,365 744,390 Q746,410 724,415 L654,395 Q644,380 649,360 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+
+  <!-- Arms -->
+  <path d="M310,390 Q280,420 260,480 L240,560 Q235,580 250,590 L275,580 L295,510 Q310,450 330,410" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <circle cx="255" cy="585" r="18" fill="url(#tt-dark)"/>
+  <circle cx="255" cy="585" r="12" fill="url(#tt-repulsor)"/>
+  <path d="M240,565 Q225,585 235,610 Q245,628 270,620 Q288,612 280,585" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M714,390 Q744,420 764,480 L784,560 Q789,580 774,590 L749,580 L729,510 Q714,450 694,410" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <circle cx="769" cy="585" r="18" fill="url(#tt-dark)"/>
+  <circle cx="769" cy="585" r="12" fill="url(#tt-repulsor)"/>
+  <path d="M784,565 Q799,585 789,610 Q779,628 754,620 Q736,612 744,585" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+
+  <!-- Legs -->
+  <path d="M405,620 L395,750 L385,875 Q380,905 405,910 L460,912 Q482,905 477,875 L467,750 L462,620 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <ellipse cx="435" cy="760" rx="30" ry="22" fill="url(#tt-armor2)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M562,620 L557,750 L552,875 Q547,905 567,910 L622,912 Q644,905 639,875 L629,750 L624,620 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <ellipse cx="592" cy="760" rx="30" ry="22" fill="url(#tt-armor2)" stroke="#AA4400" stroke-width="2"/>
+
+  <!-- Boots -->
+  <path d="M385,860 L378,915 Q370,955 390,965 L465,970 Q488,962 483,935 L477,860 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M547,860 L540,915 Q532,955 552,965 L627,970 Q650,962 645,935 L639,860 Z" fill="url(#tt-armor)" stroke="#AA4400" stroke-width="2"/>
+  <path d="M385,870 Q432,855 477,870" fill="none" stroke="#FFB040" stroke-width="3"/>
+  <path d="M547,870 Q592,855 639,870" fill="none" stroke="#FFB040" stroke-width="3"/>
+</svg>

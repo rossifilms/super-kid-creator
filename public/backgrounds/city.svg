@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0e27"/>
+      <stop offset="40%" stop-color="#1a1a4e"/>
+      <stop offset="70%" stop-color="#2d1b69"/>
+      <stop offset="100%" stop-color="#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="moonGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#fffde8"/>
+      <stop offset="100%" stop-color="#fffde800"/>
+    </linearGradient>
+    <radialGradient id="moonGlowR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffde844"/>
+      <stop offset="100%" stop-color="#fffde800"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1024" height="1024" fill="url(#nightSky)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff">
+    <circle cx="50" cy="60" r="1.5" opacity="0.9"/>
+    <circle cx="120" cy="30" r="1" opacity="0.7"/>
+    <circle cx="200" cy="80" r="2" opacity="1"/>
+    <circle cx="280" cy="45" r="1" opacity="0.6"/>
+    <circle cx="350" cy="100" r="1.5" opacity="0.8"/>
+    <circle cx="420" cy="25" r="1" opacity="0.9"/>
+    <circle cx="500" cy="70" r="2" opacity="0.7"/>
+    <circle cx="580" cy="40" r="1.5" opacity="1"/>
+    <circle cx="650" cy="90" r="1" opacity="0.6"/>
+    <circle cx="730" cy="55" r="2" opacity="0.8"/>
+    <circle cx="800" cy="30" r="1" opacity="0.9"/>
+    <circle cx="870" cy="75" r="1.5" opacity="0.7"/>
+    <circle cx="940" cy="50" r="1" opacity="1"/>
+    <circle cx="90" cy="150" r="1" opacity="0.5"/>
+    <circle cx="170" cy="180" r="1.5" opacity="0.8"/>
+    <circle cx="310" cy="160" r="1" opacity="0.6"/>
+    <circle cx="460" cy="140" r="2" opacity="0.9"/>
+    <circle cx="550" cy="170" r="1" opacity="0.7"/>
+    <circle cx="690" cy="130" r="1.5" opacity="0.8"/>
+    <circle cx="780" cy="160" r="1" opacity="0.5"/>
+    <circle cx="900" cy="145" r="2" opacity="0.9"/>
+    <circle cx="960" cy="120" r="1" opacity="0.7"/>
+    <circle cx="30" cy="220" r="1.5" opacity="0.6"/>
+    <circle cx="240" cy="230" r="1" opacity="0.8"/>
+    <circle cx="400" cy="210" r="1.5" opacity="0.5"/>
+    <circle cx="620" cy="200" r="1" opacity="0.9"/>
+    <circle cx="840" cy="220" r="2" opacity="0.7"/>
+    <circle cx="150" cy="120" r="1" opacity="0.4"/>
+    <circle cx="520" cy="110" r="1" opacity="0.6"/>
+    <circle cx="750" cy="100" r="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- Twinkling stars (larger) -->
+  <g fill="#ffffff" opacity="0.9">
+    <polygon points="200,80 202,76 206,76 203,73 204,69 200,72 196,69 197,73 194,76 198,76" fill="#fff"/>
+    <polygon points="730,55 732,51 736,51 733,48 734,44 730,47 726,44 727,48 724,51 728,51" fill="#fff"/>
+    <polygon points="460,140 462,136 466,136 463,133 464,129 460,132 456,129 457,133 454,136 458,136" fill="#fff"/>
+  </g>
+
+  <!-- Moon with glow -->
+  <circle cx="820" cy="150" r="80" fill="url(#moonGlowR)" opacity="0.3"/>
+  <circle cx="820" cy="150" r="45" fill="#fffde8"/>
+  <circle cx="808" cy="140" r="8" fill="#f0e6b0" opacity="0.4"/>
+  <circle cx="830" cy="160" r="5" fill="#f0e6b0" opacity="0.3"/>
+  <circle cx="825" cy="135" r="4" fill="#f0e6b0" opacity="0.3"/>
+
+  <!-- Distant buildings (back layer) -->
+  <g fill="#0f0f2a" opacity="0.7">
+    <rect x="0" y="480" width="60" height="544"/>
+    <rect x="70" y="440" width="50" height="584"/>
+    <rect x="130" y="500" width="70" height="524"/>
+    <rect x="210" y="420" width="55" height="604"/>
+    <rect x="275" y="460" width="65" height="564"/>
+    <rect x="350" y="430" width="50" height="594"/>
+    <rect x="410" y="470" width="60" height="554"/>
+    <rect x="480" y="410" width="55" height="614"/>
+    <rect x="545" y="450" width="70" height="574"/>
+    <rect x="625" y="490" width="50" height="534"/>
+    <rect x="685" y="440" width="60" height="584"/>
+    <rect x="755" y="470" width="55" height="554"/>
+    <rect x="820" y="420" width="65" height="604"/>
+    <rect x="895" y="460" width="60" height="564"/>
+    <rect x="965" y="440" width="59" height="584"/>
+  </g>
+
+  <!-- Main buildings (front layer) -->
+  <g fill="#141432">
+    <!-- Building 1 - tall left -->
+    <rect x="20" y="520" width="80" height="504"/>
+    <rect x="30" y="500" width="60" height="20" fill="#1a1a40"/>
+
+    <!-- Building 2 -->
+    <rect x="120" y="450" width="90" height="574"/>
+    <rect x="150" y="430" width="30" height="20" fill="#1a1a40"/>
+
+    <!-- Building 3 - skyscraper -->
+    <rect x="230" y="350" width="70" height="674"/>
+    <rect x="255" y="320" width="20" height="30" fill="#1a1a40"/>
+    <rect x="260" y="300" width="10" height="20" fill="#222255"/>
+
+    <!-- Building 4 -->
+    <rect x="320" y="480" width="85" height="544"/>
+
+    <!-- Building 5 - wide -->
+    <rect x="420" y="520" width="100" height="504"/>
+    <rect x="440" y="500" width="60" height="20" fill="#1a1a40"/>
+
+    <!-- Building 6 - tallest -->
+    <rect x="540" y="300" width="80" height="724"/>
+    <rect x="570" y="270" width="20" height="30" fill="#1a1a40"/>
+    <rect x="575" y="250" width="10" height="20" fill="#222255"/>
+    <rect x="578" y="235" width="4" height="15" fill="#ff3333" opacity="0.8"/>
+
+    <!-- Building 7 -->
+    <rect x="640" y="460" width="75" height="564"/>
+
+    <!-- Building 8 -->
+    <rect x="730" y="400" width="85" height="624"/>
+    <rect x="760" y="380" width="25" height="20" fill="#1a1a40"/>
+
+    <!-- Building 9 -->
+    <rect x="830" y="500" width="70" height="524"/>
+
+    <!-- Building 10 -->
+    <rect x="920" y="440" width="104" height="584"/>
+    <rect x="955" y="420" width="30" height="20" fill="#1a1a40"/>
+  </g>
+
+  <!-- Building windows -->
+  <g fill="#ffdd44" opacity="0.7">
+    <!-- Building 1 windows -->
+    <rect x="35" y="535" width="8" height="10" rx="1"/>
+    <rect x="50" y="535" width="8" height="10" rx="1"/>
+    <rect x="65" y="535" width="8" height="10" rx="1"/>
+    <rect x="80" y="535" width="8" height="10" rx="1"/>
+    <rect x="35" y="560" width="8" height="10" rx="1"/>
+    <rect x="65" y="560" width="8" height="10" rx="1"/>
+    <rect x="35" y="585" width="8" height="10" rx="1"/>
+    <rect x="50" y="585" width="8" height="10" rx="1"/>
+    <rect x="80" y="585" width="8" height="10" rx="1"/>
+    <rect x="50" y="610" width="8" height="10" rx="1"/>
+    <rect x="65" y="610" width="8" height="10" rx="1"/>
+
+    <!-- Building 2 windows -->
+    <rect x="130" y="470" width="8" height="10" rx="1"/>
+    <rect x="145" y="470" width="8" height="10" rx="1"/>
+    <rect x="175" y="470" width="8" height="10" rx="1"/>
+    <rect x="190" y="470" width="8" height="10" rx="1"/>
+    <rect x="130" y="495" width="8" height="10" rx="1"/>
+    <rect x="160" y="495" width="8" height="10" rx="1"/>
+    <rect x="190" y="495" width="8" height="10" rx="1"/>
+    <rect x="145" y="520" width="8" height="10" rx="1"/>
+    <rect x="175" y="520" width="8" height="10" rx="1"/>
+    <rect x="130" y="545" width="8" height="10" rx="1"/>
+    <rect x="160" y="545" width="8" height="10" rx="1"/>
+    <rect x="190" y="545" width="8" height="10" rx="1"/>
+
+    <!-- Building 3 (skyscraper) windows -->
+    <rect x="240" y="365" width="8" height="10" rx="1"/>
+    <rect x="255" y="365" width="8" height="10" rx="1"/>
+    <rect x="280" y="365" width="8" height="10" rx="1"/>
+    <rect x="240" y="390" width="8" height="10" rx="1"/>
+    <rect x="270" y="390" width="8" height="10" rx="1"/>
+    <rect x="255" y="415" width="8" height="10" rx="1"/>
+    <rect x="280" y="415" width="8" height="10" rx="1"/>
+    <rect x="240" y="440" width="8" height="10" rx="1"/>
+    <rect x="270" y="440" width="8" height="10" rx="1"/>
+    <rect x="255" y="465" width="8" height="10" rx="1"/>
+    <rect x="240" y="490" width="8" height="10" rx="1"/>
+    <rect x="280" y="490" width="8" height="10" rx="1"/>
+    <rect x="255" y="515" width="8" height="10" rx="1"/>
+    <rect x="270" y="515" width="8" height="10" rx="1"/>
+
+    <!-- Building 6 (tallest) windows -->
+    <rect x="550" y="315" width="8" height="10" rx="1"/>
+    <rect x="565" y="315" width="8" height="10" rx="1"/>
+    <rect x="595" y="315" width="8" height="10" rx="1"/>
+    <rect x="550" y="340" width="8" height="10" rx="1"/>
+    <rect x="580" y="340" width="8" height="10" rx="1"/>
+    <rect x="565" y="365" width="8" height="10" rx="1"/>
+    <rect x="595" y="365" width="8" height="10" rx="1"/>
+    <rect x="550" y="390" width="8" height="10" rx="1"/>
+    <rect x="580" y="390" width="8" height="10" rx="1"/>
+    <rect x="565" y="415" width="8" height="10" rx="1"/>
+    <rect x="550" y="440" width="8" height="10" rx="1"/>
+    <rect x="595" y="440" width="8" height="10" rx="1"/>
+    <rect x="580" y="465" width="8" height="10" rx="1"/>
+    <rect x="550" y="490" width="8" height="10" rx="1"/>
+    <rect x="565" y="490" width="8" height="10" rx="1"/>
+    <rect x="595" y="515" width="8" height="10" rx="1"/>
+
+    <!-- Building 8 windows -->
+    <rect x="740" y="415" width="8" height="10" rx="1"/>
+    <rect x="755" y="415" width="8" height="10" rx="1"/>
+    <rect x="785" y="415" width="8" height="10" rx="1"/>
+    <rect x="800" y="415" width="8" height="10" rx="1"/>
+    <rect x="740" y="440" width="8" height="10" rx="1"/>
+    <rect x="770" y="440" width="8" height="10" rx="1"/>
+    <rect x="800" y="440" width="8" height="10" rx="1"/>
+    <rect x="755" y="465" width="8" height="10" rx="1"/>
+    <rect x="785" y="465" width="8" height="10" rx="1"/>
+    <rect x="740" y="490" width="8" height="10" rx="1"/>
+    <rect x="770" y="490" width="8" height="10" rx="1"/>
+
+    <!-- Building 10 windows -->
+    <rect x="930" y="455" width="8" height="10" rx="1"/>
+    <rect x="950" y="455" width="8" height="10" rx="1"/>
+    <rect x="980" y="455" width="8" height="10" rx="1"/>
+    <rect x="1000" y="455" width="8" height="10" rx="1"/>
+    <rect x="930" y="480" width="8" height="10" rx="1"/>
+    <rect x="965" y="480" width="8" height="10" rx="1"/>
+    <rect x="1000" y="480" width="8" height="10" rx="1"/>
+    <rect x="950" y="505" width="8" height="10" rx="1"/>
+    <rect x="980" y="505" width="8" height="10" rx="1"/>
+  </g>
+
+  <!-- Cyan/blue accent windows -->
+  <g fill="#44ddff" opacity="0.6">
+    <rect x="50" y="560" width="8" height="10" rx="1"/>
+    <rect x="80" y="610" width="8" height="10" rx="1"/>
+    <rect x="160" y="470" width="8" height="10" rx="1"/>
+    <rect x="145" y="545" width="8" height="10" rx="1"/>
+    <rect x="280" y="365" width="8" height="10" rx="1" opacity="0"/>
+    <rect x="580" y="315" width="8" height="10" rx="1"/>
+    <rect x="595" y="390" width="8" height="10" rx="1"/>
+    <rect x="770" y="415" width="8" height="10" rx="1"/>
+    <rect x="740" y="465" width="8" height="10" rx="1"/>
+    <rect x="965" y="455" width="8" height="10" rx="1"/>
+    <rect x="930" y="505" width="8" height="10" rx="1"/>
+  </g>
+
+  <!-- Ground/street -->
+  <rect x="0" y="920" width="1024" height="104" fill="#0d0d20"/>
+  <rect x="0" y="918" width="1024" height="4" fill="#1a1a3a"/>
+
+  <!-- Street lights glow -->
+  <g>
+    <circle cx="200" cy="900" r="30" fill="#ffdd44" opacity="0.08"/>
+    <circle cx="200" cy="900" r="15" fill="#ffdd44" opacity="0.12"/>
+    <rect x="198" y="870" width="4" height="50" fill="#333355"/>
+    <circle cx="200" cy="870" r="5" fill="#ffdd44" opacity="0.8"/>
+
+    <circle cx="600" cy="900" r="30" fill="#ffdd44" opacity="0.08"/>
+    <circle cx="600" cy="900" r="15" fill="#ffdd44" opacity="0.12"/>
+    <rect x="598" y="870" width="4" height="50" fill="#333355"/>
+    <circle cx="600" cy="870" r="5" fill="#ffdd44" opacity="0.8"/>
+
+    <circle cx="900" cy="900" r="30" fill="#ffdd44" opacity="0.08"/>
+    <circle cx="900" cy="900" r="15" fill="#ffdd44" opacity="0.12"/>
+    <rect x="898" y="870" width="4" height="50" fill="#333355"/>
+    <circle cx="900" cy="870" r="5" fill="#ffdd44" opacity="0.8"/>
+  </g>
+
+  <!-- Atmospheric glow at bottom of buildings -->
+  <rect x="0" y="850" width="1024" height="70" fill="#2d1b69" opacity="0.15"/>
+</svg>

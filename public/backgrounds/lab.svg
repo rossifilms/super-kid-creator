@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="labWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="labFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a30"/>
+      <stop offset="100%" stop-color="#0f0f20"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ffaa"/>
+      <stop offset="100%" stop-color="#0088ff"/>
+    </linearGradient>
+    <linearGradient id="screenGlow2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4488ff"/>
+      <stop offset="100%" stop-color="#2244aa"/>
+    </linearGradient>
+    <linearGradient id="screenGlow3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff4488"/>
+      <stop offset="100%" stop-color="#aa2266"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ffcc" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00ffcc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Wall background -->
+  <rect width="1024" height="1024" fill="url(#labWall)"/>
+
+  <!-- Wall panel lines -->
+  <g stroke="#2a2a4a" stroke-width="2" opacity="0.5">
+    <line x1="0" y1="0" x2="0" y2="700"/>
+    <line x1="128" y1="0" x2="128" y2="700"/>
+    <line x1="256" y1="0" x2="256" y2="700"/>
+    <line x1="384" y1="0" x2="384" y2="700"/>
+    <line x1="512" y1="0" x2="512" y2="700"/>
+    <line x1="640" y1="0" x2="640" y2="700"/>
+    <line x1="768" y1="0" x2="768" y2="700"/>
+    <line x1="896" y1="0" x2="896" y2="700"/>
+    <line x1="1024" y1="0" x2="1024" y2="700"/>
+  </g>
+
+  <!-- Horizontal wall accent lines -->
+  <g stroke="#2a2a5a" stroke-width="1" opacity="0.3">
+    <line x1="0" y1="100" x2="1024" y2="100"/>
+    <line x1="0" y1="200" x2="1024" y2="200"/>
+    <line x1="0" y1="350" x2="1024" y2="350"/>
+    <line x1="0" y1="500" x2="1024" y2="500"/>
+    <line x1="0" y1="600" x2="1024" y2="600"/>
+  </g>
+
+  <!-- Ceiling light strip -->
+  <rect x="0" y="0" width="1024" height="6" fill="#4488ff" opacity="0.3"/>
+  <rect x="0" y="0" width="1024" height="2" fill="#88ccff" opacity="0.5"/>
+
+  <!-- Floor -->
+  <rect x="0" y="700" width="1024" height="324" fill="url(#labFloor)"/>
+  <rect x="0" y="698" width="1024" height="4" fill="#3344aa" opacity="0.3"/>
+
+  <!-- Floor grid pattern -->
+  <g stroke="#2233aa" stroke-width="1" opacity="0.1">
+    <line x1="0" y1="770" x2="1024" y2="770"/>
+    <line x1="0" y1="840" x2="1024" y2="840"/>
+    <line x1="0" y1="910" x2="1024" y2="910"/>
+    <line x1="0" y1="980" x2="1024" y2="980"/>
+    <line x1="128" y1="700" x2="128" y2="1024"/>
+    <line x1="256" y1="700" x2="256" y2="1024"/>
+    <line x1="384" y1="700" x2="384" y2="1024"/>
+    <line x1="512" y1="700" x2="512" y2="1024"/>
+    <line x1="640" y1="700" x2="640" y2="1024"/>
+    <line x1="768" y1="700" x2="768" y2="1024"/>
+    <line x1="896" y1="700" x2="896" y2="1024"/>
+  </g>
+
+  <!-- Floor light strips -->
+  <rect x="0" y="700" width="1024" height="1" fill="#00ccff" opacity="0.2"/>
+  <g stroke="#00aaff" stroke-width="1" opacity="0.08">
+    <line x1="128" y1="700" x2="128" y2="1024"/>
+    <line x1="256" y1="700" x2="256" y2="1024"/>
+    <line x1="384" y1="700" x2="384" y2="1024"/>
+    <line x1="512" y1="700" x2="512" y2="1024"/>
+    <line x1="640" y1="700" x2="640" y2="1024"/>
+    <line x1="768" y1="700" x2="768" y2="1024"/>
+    <line x1="896" y1="700" x2="896" y2="1024"/>
+  </g>
+
+  <!-- === LARGE CENTRAL SCREEN === -->
+  <g transform="translate(312, 80)">
+    <!-- Screen frame -->
+    <rect x="-5" y="-5" width="410" height="260" fill="#111128" rx="4"/>
+    <rect x="0" y="0" width="400" height="250" fill="#0a1628" rx="2"/>
+    <!-- Screen content - data visualization -->
+    <rect x="0" y="0" width="400" height="250" fill="#0a1a30" rx="2"/>
+    <!-- Grid -->
+    <g stroke="#1a3355" stroke-width="0.5" opacity="0.5">
+      <line x1="0" y1="50" x2="400" y2="50"/>
+      <line x1="0" y1="100" x2="400" y2="100"/>
+      <line x1="0" y1="150" x2="400" y2="150"/>
+      <line x1="0" y1="200" x2="400" y2="200"/>
+      <line x1="80" y1="0" x2="80" y2="250"/>
+      <line x1="160" y1="0" x2="160" y2="250"/>
+      <line x1="240" y1="0" x2="240" y2="250"/>
+      <line x1="320" y1="0" x2="320" y2="250"/>
+    </g>
+    <!-- Wave/data line -->
+    <path d="M 10,180 Q 30,160 50,170 Q 80,185 100,140 Q 120,95 140,120 Q 160,145 180,100 Q 200,55 220,80 Q 240,105 260,60 Q 280,15 300,50 Q 320,85 340,40 Q 360,0 380,30 L 390,20" stroke="#00ffaa" stroke-width="2" fill="none" opacity="0.8"/>
+    <!-- Second data line -->
+    <path d="M 10,200 Q 40,190 70,195 Q 100,200 130,175 Q 160,150 190,165 Q 220,180 250,140 Q 280,100 310,130 Q 340,160 370,120 L 390,110" stroke="#4488ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <!-- Text labels -->
+    <rect x="15" y="10" width="80" height="14" fill="#00ffaa" opacity="0.15" rx="2"/>
+    <rect x="15" y="30" width="55" height="10" fill="#4488ff" opacity="0.1" rx="2"/>
+    <!-- Data points -->
+    <circle cx="100" cy="140" r="3" fill="#00ffaa" opacity="0.8"/>
+    <circle cx="200" cy="55" r="3" fill="#00ffaa" opacity="0.8"/>
+    <circle cx="300" cy="50" r="3" fill="#00ffaa" opacity="0.8"/>
+    <!-- Screen glow -->
+    <rect x="-2" y="-2" width="404" height="254" fill="none" stroke="#00ffaa" stroke-width="1" opacity="0.2" rx="3"/>
+  </g>
+  <!-- Glow below central screen -->
+  <rect x="310" y="330" width="404" height="20" fill="#00ffaa" opacity="0.03"/>
+
+  <!-- === LEFT SCREEN PANEL === -->
+  <g transform="translate(30, 120)">
+    <rect x="-3" y="-3" width="226" height="186" fill="#111128" rx="3"/>
+    <rect x="0" y="0" width="220" height="180" fill="#0a1230" rx="2"/>
+    <!-- Hex grid / circuit pattern -->
+    <g stroke="#3344aa" stroke-width="0.5" opacity="0.4">
+      <polygon points="40,30 60,20 80,30 80,50 60,60 40,50" fill="none"/>
+      <polygon points="80,30 100,20 120,30 120,50 100,60 80,50" fill="none"/>
+      <polygon points="120,30 140,20 160,30 160,50 140,60 120,50" fill="none"/>
+      <polygon points="60,60 80,50 100,60 100,80 80,90 60,80" fill="none"/>
+      <polygon points="100,60 120,50 140,60 140,80 120,90 100,80" fill="none"/>
+      <polygon points="40,90 60,80 80,90 80,110 60,120 40,110" fill="none"/>
+      <polygon points="80,90 100,80 120,90 120,110 100,120 80,110" fill="none"/>
+      <polygon points="120,90 140,80 160,90 160,110 140,120 120,110" fill="none"/>
+    </g>
+    <!-- Highlighted hex -->
+    <polygon points="100,60 120,50 140,60 140,80 120,90 100,80" fill="#4488ff" opacity="0.15" stroke="#4488ff" stroke-width="1"/>
+    <!-- Status bars at bottom -->
+    <rect x="10" y="140" width="80" height="8" fill="#222244" rx="2"/>
+    <rect x="10" y="140" width="55" height="8" fill="#4488ff" opacity="0.5" rx="2"/>
+    <rect x="10" y="155" width="80" height="8" fill="#222244" rx="2"/>
+    <rect x="10" y="155" width="70" height="8" fill="#00ffaa" opacity="0.4" rx="2"/>
+    <rect x="100" y="140" width="80" height="8" fill="#222244" rx="2"/>
+    <rect x="100" y="140" width="40" height="8" fill="#ff4488" opacity="0.4" rx="2"/>
+    <rect x="100" y="155" width="80" height="8" fill="#222244" rx="2"/>
+    <rect x="100" y="155" width="65" height="8" fill="#ffaa44" opacity="0.4" rx="2"/>
+    <!-- Screen glow -->
+    <rect x="-1" y="-1" width="222" height="182" fill="none" stroke="#4488ff" stroke-width="1" opacity="0.15" rx="3"/>
+  </g>
+
+  <!-- === RIGHT SCREEN PANEL === -->
+  <g transform="translate(774, 120)">
+    <rect x="-3" y="-3" width="226" height="186" fill="#111128" rx="3"/>
+    <rect x="0" y="0" width="220" height="180" fill="#0a1230" rx="2"/>
+    <!-- DNA helix / molecular display -->
+    <g transform="translate(110, 90)">
+      <!-- Double helix -->
+      <path d="M -40,-60 Q -20,-40 0,-60 Q 20,-80 40,-60 Q 60,-40 80,-60" stroke="#ff4488" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M -40,-60 Q -20,-80 0,-60 Q 20,-40 40,-60 Q 60,-80 80,-60" stroke="#44aaff" stroke-width="2" fill="none" opacity="0.7"/>
+      <!-- Rungs -->
+      <line x1="-20" y1="-60" x2="-20" y2="-60" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+      <line x1="0" y1="-60" x2="0" y2="-60" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+      <line x1="20" y1="-60" x2="20" y2="-60" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+      <line x1="40" y1="-60" x2="40" y2="-60" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+      <!-- Second helix section -->
+      <path d="M -40,-20 Q -20,0 0,-20 Q 20,-40 40,-20 Q 60,0 80,-20" stroke="#ff4488" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M -40,-20 Q -20,-40 0,-20 Q 20,0 40,-20 Q 60,-40 80,-20" stroke="#44aaff" stroke-width="2" fill="none" opacity="0.7"/>
+      <!-- Third section -->
+      <path d="M -40,20 Q -20,40 0,20 Q 20,0 40,20 Q 60,40 80,20" stroke="#ff4488" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M -40,20 Q -20,0 0,20 Q 20,40 40,20 Q 60,0 80,20" stroke="#44aaff" stroke-width="2" fill="none" opacity="0.7"/>
+      <!-- Nodes -->
+      <circle cx="-30" cy="-60" r="3" fill="#ff4488" opacity="0.6"/>
+      <circle cx="10" cy="-60" r="3" fill="#44aaff" opacity="0.6"/>
+      <circle cx="50" cy="-60" r="3" fill="#ff4488" opacity="0.6"/>
+      <circle cx="-10" cy="-20" r="3" fill="#44aaff" opacity="0.6"/>
+      <circle cx="30" cy="-20" r="3" fill="#ff4488" opacity="0.6"/>
+      <circle cx="70" cy="-20" r="3" fill="#44aaff" opacity="0.6"/>
+      <circle cx="-30" cy="20" r="3" fill="#ff4488" opacity="0.6"/>
+      <circle cx="10" cy="20" r="3" fill="#44aaff" opacity="0.6"/>
+      <circle cx="50" cy="20" r="3" fill="#ff4488" opacity="0.6"/>
+    </g>
+    <!-- Labels -->
+    <rect x="10" y="10" width="60" height="10" fill="#ff4488" opacity="0.15" rx="2"/>
+    <rect x="10" y="25" width="40" height="8" fill="#44aaff" opacity="0.1" rx="2"/>
+    <rect x="-1" y="-1" width="222" height="182" fill="none" stroke="#ff4488" stroke-width="1" opacity="0.15" rx="3"/>
+  </g>
+
+  <!-- === CIRCUIT BOARD PATTERNS ON WALLS === -->
+  <!-- Left wall circuits -->
+  <g stroke="#3344aa" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 30,400 L 30,450 L 80,450 L 80,500 L 120,500"/>
+    <path d="M 30,450 L 30,520 L 60,520 L 60,560"/>
+    <path d="M 80,500 L 80,580 L 120,580 L 120,620"/>
+    <circle cx="30" cy="400" r="3" fill="#3344aa"/>
+    <circle cx="120" cy="500" r="3" fill="#3344aa"/>
+    <circle cx="60" cy="560" r="3" fill="#3344aa"/>
+    <circle cx="120" cy="620" r="3" fill="#3344aa"/>
+    <!-- Active nodes -->
+    <circle cx="80" cy="450" r="4" fill="#00ffaa" opacity="0.6"/>
+    <circle cx="80" cy="500" r="4" fill="#4488ff" opacity="0.6"/>
+  </g>
+
+  <!-- Right wall circuits -->
+  <g stroke="#3344aa" stroke-width="1.5" fill="none" opacity="0.25">
+    <path d="M 994,400 L 994,450 L 944,450 L 944,500 L 904,500"/>
+    <path d="M 994,450 L 994,520 L 964,520 L 964,560"/>
+    <path d="M 944,500 L 944,580 L 904,580 L 904,620"/>
+    <circle cx="994" cy="400" r="3" fill="#3344aa"/>
+    <circle cx="904" cy="500" r="3" fill="#3344aa"/>
+    <circle cx="964" cy="560" r="3" fill="#3344aa"/>
+    <circle cx="904" cy="620" r="3" fill="#3344aa"/>
+    <circle cx="944" cy="450" r="4" fill="#ff4488" opacity="0.6"/>
+    <circle cx="944" cy="500" r="4" fill="#00ffaa" opacity="0.6"/>
+  </g>
+
+  <!-- Center bottom circuits -->
+  <g stroke="#2233aa" stroke-width="1" fill="none" opacity="0.15">
+    <path d="M 400,650 L 400,680 L 500,680 L 500,650"/>
+    <path d="M 524,650 L 524,680 L 624,680 L 624,650"/>
+    <path d="M 450,680 L 450,698"/>
+    <path d="M 574,680 L 574,698"/>
+    <circle cx="450" cy="680" r="2" fill="#00ffaa" opacity="0.4"/>
+    <circle cx="574" cy="680" r="2" fill="#4488ff" opacity="0.4"/>
+  </g>
+
+  <!-- === LAB EQUIPMENT - LEFT SIDE === -->
+  <!-- Console/desk left -->
+  <g transform="translate(40, 600)">
+    <rect x="0" y="50" width="200" height="100" fill="#222240" rx="3"/>
+    <rect x="5" y="55" width="190" height="40" fill="#111130" rx="2"/>
+    <!-- Mini screens on console -->
+    <rect x="10" y="60" width="50" height="30" fill="#0a1a30" rx="1"/>
+    <rect x="12" y="62" width="46" height="26" fill="#001a2a" rx="1"/>
+    <!-- Bar graph on mini screen -->
+    <rect x="16" y="78" width="6" height="8" fill="#00ffaa" opacity="0.6"/>
+    <rect x="24" y="72" width="6" height="14" fill="#00ffaa" opacity="0.5"/>
+    <rect x="32" y="75" width="6" height="11" fill="#00ffaa" opacity="0.7"/>
+    <rect x="40" y="68" width="6" height="18" fill="#00ffaa" opacity="0.4"/>
+    <rect x="48" y="80" width="6" height="6" fill="#00ffaa" opacity="0.6"/>
+
+    <rect x="70" y="60" width="50" height="30" fill="#0a1a30" rx="1"/>
+    <rect x="72" y="62" width="46" height="26" fill="#001a2a" rx="1"/>
+    <!-- Waveform on mini screen -->
+    <path d="M 76,75 Q 82,65 88,75 Q 94,85 100,75 Q 106,65 112,75" stroke="#4488ff" stroke-width="1.5" fill="none" opacity="0.7"/>
+
+    <!-- Buttons -->
+    <circle cx="140" cy="70" r="5" fill="#333355"/>
+    <circle cx="140" cy="70" r="3" fill="#00ff88" opacity="0.6"/>
+    <circle cx="158" cy="70" r="5" fill="#333355"/>
+    <circle cx="158" cy="70" r="3" fill="#ff4444" opacity="0.4"/>
+    <circle cx="176" cy="70" r="5" fill="#333355"/>
+    <circle cx="176" cy="70" r="3" fill="#ffaa44" opacity="0.5"/>
+
+    <!-- Keyboard area -->
+    <rect x="10" y="100" width="180" height="20" fill="#1a1a35" rx="2"/>
+    <g fill="#2a2a50" opacity="0.8">
+      <rect x="14" y="103" width="14" height="6" rx="1"/>
+      <rect x="30" y="103" width="14" height="6" rx="1"/>
+      <rect x="46" y="103" width="14" height="6" rx="1"/>
+      <rect x="62" y="103" width="14" height="6" rx="1"/>
+      <rect x="78" y="103" width="14" height="6" rx="1"/>
+      <rect x="94" y="103" width="14" height="6" rx="1"/>
+      <rect x="110" y="103" width="14" height="6" rx="1"/>
+      <rect x="126" y="103" width="14" height="6" rx="1"/>
+      <rect x="142" y="103" width="14" height="6" rx="1"/>
+      <rect x="158" y="103" width="14" height="6" rx="1"/>
+      <rect x="174" y="103" width="14" height="6" rx="1"/>
+      <rect x="14" y="112" width="14" height="6" rx="1"/>
+      <rect x="30" y="112" width="14" height="6" rx="1"/>
+      <rect x="46" y="112" width="14" height="6" rx="1"/>
+      <rect x="62" y="112" width="14" height="6" rx="1"/>
+      <rect x="78" y="112" width="14" height="6" rx="1"/>
+      <rect x="94" y="112" width="14" height="6" rx="1"/>
+      <rect x="110" y="112" width="14" height="6" rx="1"/>
+      <rect x="126" y="112" width="14" height="6" rx="1"/>
+      <rect x="142" y="112" width="14" height="6" rx="1"/>
+      <rect x="158" y="112" width="50" height="6" rx="1"/>
+    </g>
+  </g>
+
+  <!-- === LAB EQUIPMENT - RIGHT SIDE === -->
+  <!-- Console/desk right -->
+  <g transform="translate(784, 600)">
+    <rect x="0" y="50" width="200" height="100" fill="#222240" rx="3"/>
+    <rect x="5" y="55" width="190" height="40" fill="#111130" rx="2"/>
+    <!-- Mini screen -->
+    <rect x="10" y="60" width="85" height="30" fill="#0a1a30" rx="1"/>
+    <rect x="12" y="62" width="81" height="26" fill="#001a2a" rx="1"/>
+    <!-- Pie chart on screen -->
+    <circle cx="52" cy="75" r="10" fill="#001a2a" stroke="#3344aa" stroke-width="0.5"/>
+    <path d="M 52,75 L 52,65 A 10,10 0 0,1 62,75 Z" fill="#00ffaa" opacity="0.5"/>
+    <path d="M 52,75 L 62,75 A 10,10 0 0,1 47,83 Z" fill="#4488ff" opacity="0.5"/>
+    <path d="M 52,75 L 47,83 A 10,10 0 0,1 42,75 Z" fill="#ff4488" opacity="0.5"/>
+    <path d="M 52,75 L 42,75 A 10,10 0 0,1 52,65 Z" fill="#ffaa44" opacity="0.5"/>
+
+    <!-- Sliders -->
+    <rect x="110" y="62" width="75" height="4" fill="#222244" rx="2"/>
+    <rect x="110" y="62" width="50" height="4" fill="#4488ff" opacity="0.4" rx="2"/>
+    <circle cx="160" cy="64" r="4" fill="#4488ff" opacity="0.6"/>
+    <rect x="110" y="72" width="75" height="4" fill="#222244" rx="2"/>
+    <rect x="110" y="72" width="35" height="4" fill="#00ffaa" opacity="0.4" rx="2"/>
+    <circle cx="145" cy="74" r="4" fill="#00ffaa" opacity="0.6"/>
+    <rect x="110" y="82" width="75" height="4" fill="#222244" rx="2"/>
+    <rect x="110" y="82" width="60" height="4" fill="#ff4488" opacity="0.4" rx="2"/>
+    <circle cx="170" cy="84" r="4" fill="#ff4488" opacity="0.6"/>
+
+    <!-- Keyboard -->
+    <rect x="10" y="100" width="180" height="20" fill="#1a1a35" rx="2"/>
+    <g fill="#2a2a50" opacity="0.8">
+      <rect x="14" y="103" width="14" height="6" rx="1"/>
+      <rect x="30" y="103" width="14" height="6" rx="1"/>
+      <rect x="46" y="103" width="14" height="6" rx="1"/>
+      <rect x="62" y="103" width="14" height="6" rx="1"/>
+      <rect x="78" y="103" width="14" height="6" rx="1"/>
+      <rect x="94" y="103" width="14" height="6" rx="1"/>
+      <rect x="110" y="103" width="14" height="6" rx="1"/>
+      <rect x="126" y="103" width="14" height="6" rx="1"/>
+      <rect x="142" y="103" width="14" height="6" rx="1"/>
+      <rect x="158" y="103" width="14" height="6" rx="1"/>
+      <rect x="174" y="103" width="14" height="6" rx="1"/>
+      <rect x="14" y="112" width="14" height="6" rx="1"/>
+      <rect x="30" y="112" width="14" height="6" rx="1"/>
+      <rect x="46" y="112" width="14" height="6" rx="1"/>
+      <rect x="62" y="112" width="14" height="6" rx="1"/>
+      <rect x="78" y="112" width="14" height="6" rx="1"/>
+      <rect x="94" y="112" width="14" height="6" rx="1"/>
+      <rect x="110" y="112" width="14" height="6" rx="1"/>
+      <rect x="126" y="112" width="14" height="6" rx="1"/>
+      <rect x="142" y="112" width="14" height="6" rx="1"/>
+      <rect x="158" y="112" width="50" height="6" rx="1"/>
+    </g>
+  </g>
+
+  <!-- === CENTER ENERGY CORE === -->
+  <g transform="translate(512, 550)">
+    <!-- Glow -->
+    <circle cx="0" cy="0" r="80" fill="url(#coreGlow)"/>
+    <circle cx="0" cy="0" r="50" fill="#00ffcc" opacity="0.04"/>
+    <!-- Containment ring -->
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#00ddaa" stroke-width="2" opacity="0.4"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#00ffcc" stroke-width="1" opacity="0.3"/>
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#00bbaa" stroke-width="1" opacity="0.2"/>
+    <!-- Core -->
+    <circle cx="0" cy="0" r="15" fill="#00ffcc" opacity="0.3"/>
+    <circle cx="0" cy="0" r="8" fill="#00ffee" opacity="0.5"/>
+    <circle cx="0" cy="0" r="3" fill="#ffffff" opacity="0.7"/>
+    <!-- Rotating elements -->
+    <g opacity="0.3">
+      <rect x="-1" y="-42" width="2" height="10" fill="#00ffcc"/>
+      <rect x="-1" y="32" width="2" height="10" fill="#00ffcc"/>
+      <rect x="-42" y="-1" width="10" height="2" fill="#00ffcc"/>
+      <rect x="32" y="-1" width="10" height="2" fill="#00ffcc"/>
+    </g>
+    <!-- Support pedestal -->
+    <rect x="-25" y="45" width="50" height="8" fill="#222240" rx="2"/>
+    <rect x="-20" y="53" width="40" height="45" fill="#1a1a35"/>
+    <rect x="-28" y="98" width="56" height="6" fill="#222240" rx="2"/>
+  </g>
+
+  <!-- === SIDE EQUIPMENT === -->
+  <!-- Server rack left -->
+  <g transform="translate(280, 380)">
+    <rect x="0" y="0" width="60" height="200" fill="#1a1a35" rx="2"/>
+    <rect x="5" y="10" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="30" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="50" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="70" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="90" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="110" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="130" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="150" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="170" width="50" height="15" fill="#111128" rx="1"/>
+    <!-- LED indicators -->
+    <circle cx="48" cy="17" r="2" fill="#00ff88" opacity="0.8"/>
+    <circle cx="48" cy="37" r="2" fill="#00ff88" opacity="0.6"/>
+    <circle cx="48" cy="57" r="2" fill="#ffaa44" opacity="0.7"/>
+    <circle cx="48" cy="77" r="2" fill="#00ff88" opacity="0.8"/>
+    <circle cx="48" cy="97" r="2" fill="#00ff88" opacity="0.6"/>
+    <circle cx="48" cy="117" r="2" fill="#ff4444" opacity="0.5"/>
+    <circle cx="48" cy="137" r="2" fill="#00ff88" opacity="0.7"/>
+    <circle cx="48" cy="157" r="2" fill="#00ff88" opacity="0.8"/>
+    <circle cx="48" cy="177" r="2" fill="#ffaa44" opacity="0.6"/>
+  </g>
+
+  <!-- Server rack right -->
+  <g transform="translate(684, 380)">
+    <rect x="0" y="0" width="60" height="200" fill="#1a1a35" rx="2"/>
+    <rect x="5" y="10" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="30" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="50" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="70" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="90" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="110" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="130" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="150" width="50" height="15" fill="#111128" rx="1"/>
+    <rect x="5" y="170" width="50" height="15" fill="#111128" rx="1"/>
+    <circle cx="12" cy="17" r="2" fill="#00ff88" opacity="0.7"/>
+    <circle cx="12" cy="37" r="2" fill="#00ff88" opacity="0.8"/>
+    <circle cx="12" cy="57" r="2" fill="#00ff88" opacity="0.6"/>
+    <circle cx="12" cy="77" r="2" fill="#ffaa44" opacity="0.7"/>
+    <circle cx="12" cy="97" r="2" fill="#00ff88" opacity="0.8"/>
+    <circle cx="12" cy="117" r="2" fill="#00ff88" opacity="0.6"/>
+    <circle cx="12" cy="137" r="2" fill="#ff4444" opacity="0.5"/>
+    <circle cx="12" cy="157" r="2" fill="#00ff88" opacity="0.7"/>
+    <circle cx="12" cy="177" r="2" fill="#00ff88" opacity="0.8"/>
+  </g>
+
+  <!-- === FLOATING HOLOGRAPHIC ELEMENTS === -->
+  <g opacity="0.2">
+    <!-- Holographic circle -->
+    <circle cx="400" cy="450" r="25" fill="none" stroke="#00ffcc" stroke-width="1" stroke-dasharray="4,3"/>
+    <circle cx="400" cy="450" r="18" fill="none" stroke="#00ffcc" stroke-width="0.5"/>
+    <!-- Holographic triangle -->
+    <polygon points="624,430 604,465 644,465" fill="none" stroke="#4488ff" stroke-width="1"/>
+    <polygon points="624,438 612,458 636,458" fill="none" stroke="#4488ff" stroke-width="0.5"/>
+  </g>
+
+  <!-- Ambient glow effects -->
+  <rect x="300" y="75" width="424" height="260" fill="#00ffaa" opacity="0.015"/>
+  <circle cx="512" cy="550" r="120" fill="#00ffcc" opacity="0.02"/>
+</svg>

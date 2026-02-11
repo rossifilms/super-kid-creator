@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256">
+  <defs>
+    <linearGradient id="wz-robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6A0DAD"/>
+      <stop offset="100%" stop-color="#2D004F"/>
+    </linearGradient>
+    <linearGradient id="wz-hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5C0099"/>
+      <stop offset="100%" stop-color="#3A0066"/>
+    </linearGradient>
+    <linearGradient id="wz-staff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B6914"/>
+      <stop offset="100%" stop-color="#5C3A1E"/>
+    </linearGradient>
+    <radialGradient id="wz-orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#80D0FF"/>
+      <stop offset="100%" stop-color="#4040FF"/>
+    </radialGradient>
+    <radialGradient id="wz-sparkle" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Staff -->
+  <line x1="200" y1="80" x2="200" y2="960" stroke="url(#wz-staff)" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="200" cy="70" r="30" fill="url(#wz-orb)"/>
+  <path d="M180,95 Q170,80 175,65 Q178,50 185,45" fill="none" stroke="#8B6914" stroke-width="4"/>
+  <path d="M220,95 Q230,80 225,65 Q222,50 215,45" fill="none" stroke="#8B6914" stroke-width="4"/>
+
+  <!-- Hat -->
+  <path d="M390,120 L512,0 L634,120 Q634,150 600,160 L560,165 L464,165 L424,160 Q390,150 390,120 Z" fill="url(#wz-hat)"/>
+  <ellipse cx="512" cy="155" rx="140" ry="25" fill="url(#wz-hat)" stroke="#3A0066" stroke-width="2"/>
+  <polygon points="480,80 483,90 493,90 485,96 488,106 480,100 472,106 475,96 467,90 477,90" fill="#FFD700" opacity="0.8"/>
+  <polygon points="540,55 542,62 549,62 543,66 545,73 540,69 535,73 537,66 531,62 538,62" fill="#FFD700" opacity="0.6"/>
+  <path d="M410,140 Q512,125 614,140" fill="none" stroke="#FFD700" stroke-width="4"/>
+
+  <!-- Face area -->
+  <circle cx="512" cy="210" r="60" fill="none"/>
+
+  <!-- Beard -->
+  <path d="M462,265 Q480,280 512,320 Q544,280 562,265 Q570,280 565,310 Q555,360 512,390 Q469,360 459,310 Q454,280 462,265" fill="#E0E0E0" opacity="0.85"/>
+
+  <!-- Collar -->
+  <path d="M430,280 Q512,310 594,280 Q600,300 590,320 Q512,350 434,320 Q424,300 430,280" fill="#7B1FA2" stroke="#5C0099" stroke-width="2"/>
+
+  <!-- Robe body -->
+  <path d="M400,320 Q370,330 340,400 L280,700 Q260,800 280,900 L350,970 Q400,990 512,990 Q624,990 674,970 L744,900 Q764,800 744,700 L684,400 Q654,330 624,320 Z" fill="url(#wz-robe)"/>
+
+  <!-- Belt -->
+  <path d="M380,530 Q512,510 644,530 L644,555 Q512,535 380,555 Z" fill="#FFD700" opacity="0.8"/>
+  <circle cx="512" cy="542" r="18" fill="#FFD700" stroke="#CC8800" stroke-width="2"/>
+
+  <!-- Sleeves -->
+  <path d="M340,400 Q300,420 260,500 L220,600 Q210,640 240,650 L280,640 L320,550 Q340,470 355,430" fill="url(#wz-robe)"/>
+  <ellipse cx="240" cy="650" rx="20" ry="18" fill="#FFDAB9"/>
+  <path d="M684,400 Q724,420 764,500 L804,600 Q814,640 784,650 L744,640 L704,550 Q684,470 669,430" fill="url(#wz-robe)"/>
+  <ellipse cx="784" cy="650" rx="20" ry="18" fill="#FFDAB9"/>
+
+  <!-- Sparkles -->
+  <circle cx="150" cy="120" r="15" fill="url(#wz-sparkle)"/>
+  <circle cx="870" cy="200" r="10" fill="url(#wz-sparkle)"/>
+  <circle cx="890" cy="500" r="12" fill="url(#wz-sparkle)"/>
+  <polygon points="100,300 103,310 113,310 105,316 108,326 100,320 92,326 95,316 87,310 97,310" fill="#FFD700" opacity="0.7"/>
+  <polygon points="900,350 903,360 913,360 905,366 908,376 900,370 892,376 895,366 887,360 897,360" fill="#FFD700" opacity="0.6"/>
+</svg>

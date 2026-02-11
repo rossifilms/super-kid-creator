@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="og-suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00BFA5"/>
+      <stop offset="100%" stop-color="#005F50"/>
+    </linearGradient>
+    <linearGradient id="og-suit2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00897B"/>
+      <stop offset="100%" stop-color="#004D40"/>
+    </linearGradient>
+    <linearGradient id="og-trident" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="og-scale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#26C6DA"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+    <pattern id="scales" x="0" y="0" width="30" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0,13 Q15,0 30,13" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.6"/>
+      <path d="M15,26 Q30,13 45,26" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.6"/>
+      <path d="M-15,26 Q0,13 15,26" fill="none" stroke="#00897B" stroke-width="1.5" opacity="0.6"/>
+    </pattern>
+    <radialGradient id="og-gem" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#80DEEA"/>
+      <stop offset="100%" stop-color="#006064"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Trident - behind body on right side -->
+  <line x1="820" y1="50" x2="820" y2="960" stroke="url(#og-trident)" stroke-width="10" stroke-linecap="round"/>
+  <!-- Trident head -->
+  <path d="M820,50 L820,10 Q820,0 820,10" fill="none" stroke="url(#og-trident)" stroke-width="10"/>
+  <!-- Center prong -->
+  <path d="M815,100 L820,20 L825,100" fill="url(#og-trident)" stroke="#B8860B" stroke-width="1"/>
+  <path d="M820,20 L820,5" fill="none" stroke="url(#og-trident)" stroke-width="6"/>
+  <!-- Left prong -->
+  <path d="M790,110 L780,40 Q778,25 785,20 L790,30 L800,110" fill="url(#og-trident)" stroke="#B8860B" stroke-width="1"/>
+  <!-- Right prong -->
+  <path d="M840,110 L850,40 Q852,25 845,20 L840,30 L830,110" fill="url(#og-trident)" stroke="#B8860B" stroke-width="1"/>
+  <!-- Trident cross guard -->
+  <rect x="790" y="100" width="60" height="12" rx="4" fill="url(#og-trident)" stroke="#B8860B" stroke-width="1"/>
+  <!-- Trident decorative ring -->
+  <ellipse cx="820" cy="130" rx="12" ry="6" fill="url(#og-trident)" stroke="#B8860B" stroke-width="1"/>
+
+  <!-- Crown/tiara on head area -->
+  <path d="M440,115 L455,85 L480,110 L512,70 L544,110 L569,85 L584,115" fill="none" stroke="#FFD700" stroke-width="4"/>
+  <path d="M440,115 L584,115" fill="none" stroke="#FFD700" stroke-width="3"/>
+  <!-- Crown gems -->
+  <circle cx="512" cy="82" r="6" fill="url(#og-gem)"/>
+  <circle cx="460" cy="95" r="4" fill="url(#og-gem)"/>
+  <circle cx="564" cy="95" r="4" fill="url(#og-gem)"/>
+
+  <!-- Face area - transparent -->
+  <circle cx="512" cy="185" r="85" fill="none"/>
+
+  <!-- Neck -->
+  <rect x="478" y="265" width="68" height="40" rx="8" fill="#FFDAB9"/>
+
+  <!-- Collar - scale pattern collar -->
+  <path d="M420,300 Q512,280 604,300 Q615,320 604,340 Q512,320 420,340 Q409,320 420,300" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <!-- Collar gems -->
+  <circle cx="512" cy="310" r="8" fill="url(#og-gem)" stroke="#00838F" stroke-width="1"/>
+
+  <!-- Body / Torso -->
+  <path d="M400,340 Q375,340 365,370 L350,540 Q350,580 395,590 L430,590 L594,590 L629,590 Q674,580 674,540 L659,370 Q649,340 624,340 Z" fill="url(#og-suit)" stroke="#005F50" stroke-width="2"/>
+
+  <!-- Scale pattern overlay on torso -->
+  <rect x="365" y="340" width="294" height="250" rx="20" fill="url(#scales)" opacity="0.8" clip-path="inset(0)"/>
+
+  <!-- Chest emblem - wave/trident symbol -->
+  <circle cx="512" cy="430" r="40" fill="url(#og-suit2)" stroke="#26C6DA" stroke-width="3"/>
+  <path d="M495,440 L512,410 L529,440" fill="none" stroke="#FFD700" stroke-width="3"/>
+  <line x1="512" y1="410" x2="512" y2="455" stroke="#FFD700" stroke-width="3"/>
+  <path d="M490,455 Q512,445 534,455" fill="none" stroke="#26C6DA" stroke-width="2"/>
+  <path d="M485,462 Q512,450 539,462" fill="none" stroke="#26C6DA" stroke-width="2"/>
+
+  <!-- Belt -->
+  <rect x="388" y="580" width="248" height="28" rx="8" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <!-- Belt buckle -->
+  <path d="M497,577 L527,577 L532,594 L527,611 L497,611 L492,594 Z" fill="#FFD700" stroke="#B8860B" stroke-width="2"/>
+  <circle cx="512" cy="594" r="6" fill="url(#og-gem)"/>
+
+  <!-- Arms -->
+  <!-- Left arm -->
+  <path d="M365,370 Q315,380 275,450 L245,550 Q235,575 255,585 L280,575 L310,490 Q335,425 365,405" fill="url(#og-suit)" stroke="#005F50" stroke-width="2"/>
+  <!-- Left arm scales -->
+  <path d="M300,460 Q315,450 330,460" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <path d="M290,480 Q305,470 320,480" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <path d="M280,500 Q295,490 310,500" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <!-- Left hand/gauntlet -->
+  <path d="M245,550 Q228,578 238,598 Q248,615 270,608 Q288,600 283,575" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <!-- Left fin on forearm -->
+  <path d="M270,480 Q250,460 240,480 Q255,475 270,490" fill="#26C6DA" opacity="0.7"/>
+
+  <!-- Right arm -->
+  <path d="M659,370 Q709,380 749,450 L779,550 Q789,575 769,585 L744,575 L714,490 Q689,425 659,405" fill="url(#og-suit)" stroke="#005F50" stroke-width="2"/>
+  <!-- Right arm scales -->
+  <path d="M724,460 Q709,450 694,460" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <path d="M734,480 Q719,470 704,480" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <path d="M744,500 Q729,490 714,500" fill="none" stroke="#00897B" stroke-width="2" opacity="0.6"/>
+  <!-- Right hand/gauntlet -->
+  <path d="M779,550 Q796,578 786,598 Q776,615 754,608 Q736,600 741,575" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <!-- Right fin on forearm -->
+  <path d="M754,480 Q774,460 784,480 Q769,475 754,490" fill="#26C6DA" opacity="0.7"/>
+
+  <!-- Legs -->
+  <!-- Left leg -->
+  <path d="M410,608 L400,750 L390,870 Q385,900 410,905 L460,905 Q480,900 475,870 L465,750 L460,608 Z" fill="url(#og-suit)" stroke="#005F50" stroke-width="2"/>
+  <!-- Right leg -->
+  <path d="M564,608 L559,750 L554,870 Q549,900 569,905 L619,905 Q639,900 634,870 L629,750 L624,608 Z" fill="url(#og-suit)" stroke="#005F50" stroke-width="2"/>
+
+  <!-- Leg scales -->
+  <path d="M405,700 Q435,690 465,700" fill="none" stroke="#00897B" stroke-width="2" opacity="0.5"/>
+  <path d="M400,725 Q435,715 470,725" fill="none" stroke="#00897B" stroke-width="2" opacity="0.5"/>
+  <path d="M559,700 Q589,690 619,700" fill="none" stroke="#00897B" stroke-width="2" opacity="0.5"/>
+  <path d="M554,725 Q589,715 624,725" fill="none" stroke="#00897B" stroke-width="2" opacity="0.5"/>
+
+  <!-- Leg fins -->
+  <path d="M395,780 Q370,760 365,785 Q380,778 400,790" fill="#26C6DA" opacity="0.6"/>
+  <path d="M629,780 Q654,760 659,785 Q644,778 624,790" fill="#26C6DA" opacity="0.6"/>
+
+  <!-- Boots -->
+  <path d="M390,860 L382,920 Q375,955 395,965 L465,968 Q485,962 480,935 L475,860 Z" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <path d="M554,860 L546,920 Q539,955 559,965 L629,968 Q649,962 644,935 L639,860 Z" fill="url(#og-scale)" stroke="#00838F" stroke-width="2"/>
+  <!-- Boot fin details -->
+  <path d="M375,930 Q365,910 355,935 Q368,925 380,940" fill="#26C6DA" opacity="0.7"/>
+  <path d="M649,930 Q659,910 669,935 Q656,925 644,940" fill="#26C6DA" opacity="0.7"/>
+
+  <!-- Bubbles -->
+  <circle cx="140" cy="300" r="12" fill="none" stroke="#80DEEA" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="160" cy="260" r="8" fill="none" stroke="#80DEEA" stroke-width="1" opacity="0.3"/>
+  <circle cx="125" cy="350" r="6" fill="none" stroke="#80DEEA" stroke-width="1" opacity="0.3"/>
+  <circle cx="880" cy="400" r="10" fill="none" stroke="#80DEEA" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="900" cy="360" r="7" fill="none" stroke="#80DEEA" stroke-width="1" opacity="0.3"/>
+  <circle cx="870" cy="450" r="5" fill="none" stroke="#80DEEA" stroke-width="1" opacity="0.3"/>
+  <circle cx="150" cy="700" r="9" fill="none" stroke="#80DEEA" stroke-width="1" opacity="0.35"/>
+  <circle cx="870" cy="650" r="11" fill="none" stroke="#80DEEA" stroke-width="1.5" opacity="0.35"/>
+</svg>
